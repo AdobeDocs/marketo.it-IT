@@ -4,9 +4,9 @@ user-guide-title: Guida di Marketo
 user-guide-description: Documentazione del prodotto Marketo
 feature-set: Marketo Engage
 nudge: toc-retry
-source-git-commit: 57f148c56e1d0690db8abdac5ba22dfeed20c35f
+source-git-commit: a30f1b345b1f1df875e6bb1b9a4624de050747d8
 workflow-type: tm+mt
-source-wordcount: '8953'
+source-wordcount: '8954'
 ht-degree: 96%
 ---
 
@@ -499,7 +499,8 @@ ht-degree: 96%
       + [Indagare sui lead](product-docs/coworker-for-marketo/skills/investigate-leads.md)
       + [Importa lead](product-docs/coworker-for-marketo/skills/import-leads.md)
       + [Convalida programmi](product-docs/coworker-for-marketo/skills/validate-programs.md)
-    + [MCP MARKETO](https://experienceleague.adobe.com/it/docs/marketo-developer/marketo/mcp-server)
+      + {hide-from-toc}[Osservabilità](product-docs/coworker-for-marketo/skills/observability.md)
+    + [MCP MARKETO](https://experienceleague.adobe.com/en/docs/marketo-developer/marketo/mcp-server)
   + Pannello CX Enterprise Coworker {#coworker-panel}
     + {hide-from-toc}[Panoramica](product-docs/coworker-panel/overview.md)
   + Sincronizzazione CRM {#crm-sync}
