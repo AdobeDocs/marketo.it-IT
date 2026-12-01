@@ -4,7 +4,7 @@ title: Informazioni sulla superficie
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: 93860bbe8ed1d8396c0d97692fe45609932cc060
+source-git-commit: 3b17378e0bddc10239dd9370ee0d6038312a4cd6
 workflow-type: tm+mt
 source-wordcount: '1250'
 ht-degree: 1%
@@ -142,9 +142,9 @@ Utilizzate questi prompt come punto di partenza. Sostituisci date e nomi con val
 - &quot;Mostra costo per successo per i programmi del webinar.&quot;
 - &quot;Quali programmi hanno influenzato di più la pipeline?&quot;
 
-### Database lead {#lead-database}
+### Database persona/lead {#database}
 
-- &quot;Riepiloga il mio database di lead: commerciabile, rinuncia e non valido.&quot;
+- &quot;Riepiloga il database: commerciabile, rinuncia e non valido.&quot;
 - &quot;Da dove vengono le mie tracce?&quot;
 - &quot;Quali origini presentano le peggiori percentuali di e-mail non valide?&quot;
 - &quot;Nuovi lead mensili negli ultimi 12 mesi&quot;.
