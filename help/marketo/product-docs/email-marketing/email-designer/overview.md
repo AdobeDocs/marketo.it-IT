@@ -1,8 +1,8 @@
 ---
 solution: Marketo Engage
 product: marketo
-description: Scopri E-mail Designer e il suo editor drag-and-drop. Creazione e personalizzazione di modelli e-mail in Marketo Engage per una maggiore produttività.
-title: Panoramica
+description: Scopri l’interfaccia drag-and-drop di E-mail Designer, i modelli pronti all’uso, i moduli e i temi del brand, oltre a come accedervi e iniziare subito.
+title: Panoramica di E-mail designer
 feature: Email Designer
 exl-id: d31ce148-1feb-411e-bd10-453a6c7878fb
 TQID: 'https://experienceleague.adobe.com/cw1syg5OvYwuB1v-MnQEmW7NB5-A5TnkBn-bnxEzFgw'
@@ -34,22 +34,20 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
-source-wordcount: '672'
-ht-degree: 89%
+source-wordcount: '670'
+ht-degree: 34%
 ---
 # Panoramica di E-mail designer {#overview}
 
-Ti diamo il benvenuto nel nuovo E-mail designer di Adobe Marketo Engage.
-
-E-mail designer è l’innovazione più recente introdotta in Marketo Engage: progettata per fornire un’esperienza rivisitata di creazione di modelli per e-mail, offre maggiore produttività ed efficienza grazie a un editor visivo basato su trascinamento e a modelli standard preconfigurati. Così puoi creare facilmente modelli per e-mail personalizzati senza i costi associati a fornitori esterni.
+E-mail Designer offre un’alternativa moderna all’editor e-mail legacy, con un’interfaccia visiva drag-and-drop e modelli standard pronti all’uso che migliorano produttività ed efficienza. Ti consente di creare e personalizzare modelli e-mail internamente, senza dover pagare per fornitori esterni.
 
 ## Come accedervi {#how-to-access}
 
 +++Scopri come accedere a E-mail designer
 
-Per accedere al nuovo E-mail designer, il tuo abbonamento a Marketo Engage deve essere stato migrato ad [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/it/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Se il tuo abbonamento non è ancora stato migrato e desideri velocizzarne il processo, contatta il team di Adobe Account (il tuo account manager) o l’[assistenza Marketo](https://nation.marketo.com/t5/support/ct-p/Support).
+Per accedere a E-mail Designer, è necessario eseguire la migrazione della sottoscrizione Marketo Engage a [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/it/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Se non hai ancora eseguito la migrazione, contatta il team dell&#39;account Adobe (il tuo account manager) o il [supporto Marketo](https://nation.marketo.com/t5/support/ct-p/Support).
 
 ### Aggiungere utenti {#add-users}
 
@@ -71,43 +69,45 @@ Per accedere al nuovo E-mail designer, il tuo abbonamento a Marketo Engage deve 
 
 ### Guida introduttiva {#getting-started}
 
-* [Creazione di e-mail](/help/marketo/product-docs/email-marketing/email-designer/email-authoring.md){target="_blank"}: scopri come creare, progettare e fare riferimento a un’e-mail nel nuovo editor.
+L&#39;articolo [Creazione di e-mail](/help/marketo/product-docs/email-marketing/email-designer/email-authoring.md){target="_blank"} include tutto il necessario per iniziare. Scopri come creare, progettare e fare riferimento a un’e-mail in E-mail Designer.
 
-* [Creazione di modelli per e-mail](/help/marketo/product-docs/email-marketing/email-designer/email-template-authoring.md){target="_blank"}: scopri come creare, progettare e accedere a un modello per e-mail nel nuovo editor.
+**Altri articoli utili**
+
+* [Authoring di modelli e-mail](/help/marketo/product-docs/email-marketing/email-designer/email-template-authoring.md){target="_blank"}: scopri come creare, progettare e accedere a un modello e-mail in E-mail Designer.
 
 * [Frammenti](/help/marketo/product-docs/email-marketing/email-designer/fragments.md){target="_blank"}: scopri come creare e utilizzare frammenti di contenuto visivo come componenti riutilizzabili per e-mail e relativi modelli.
 
-### Nuove funzioni {#new-features}
+### Funzioni più recenti {#latest-features}
 
-* [Convertitore da immagine ad HTML](/help/marketo/product-docs/email-marketing/email-designer/feature-comparison.md){target="_blank"}: carica un file immagine conforme con PNG/JPEG di un’e-mail; verrà automaticamente convertito in HTML da utilizzare nel nuovo E-mail designer.
+* [Moduli](/help/marketo/product-docs/email-marketing/email-designer/feature-comparison.md){target="_blank"}: accedi a una libreria di moduli: blocchi di contenuto pronti all&#39;uso e completamente strutturati progettati per accelerare l&#39;assembly delle e-mail e promuovere la coerenza della progettazione nelle comunicazioni.
+
+* [Image to HTML converter](/help/marketo/product-docs/email-marketing/email-designer/feature-comparison.md){target="_blank"}: carica un file di immagine PNG/JPEG conforme di un&#39;e-mail che verrà automaticamente convertito in HTML per l&#39;utilizzo nel Designer e-mail.
 
 * [Temi del brand](/help/marketo/product-docs/email-marketing/email-designer/brands/brand-themes.md){target="_blank"}: definisci i temi del brand in Marketo Engage. Le configurazioni di stile possono essere riutilizzate e applicate ai modelli per e-mail e ad altre risorse e-mail al fine di mantenere la coerenza del brand.
 
-* [Importazione modelli](/help/marketo/product-docs/email-marketing/email-designer/import-template.md){target="_blank"}: importa i modelli per e-mail dall’editor e-mail classico per creare modelli compatibili con il nuovo E-mail designer in Design Studio.
-
-* [Contenuti condizionali](/help/marketo/product-docs/email-marketing/email-designer/conditional-content.md){target="_blank"}: funzione di parità per il nuovo E-mail designer, che estende la personalizzazione delle e-mail oltre l’utilizzo dei token.
+* [Importazione modelli](/help/marketo/product-docs/email-marketing/email-designer/import-template.md){target="_blank"}: importa i modelli e-mail dall&#39;editor e-mail legacy per creare modelli compatibili con E-mail Designer in Design Studio.
 
 ## Domande frequenti {#faq}
 
-**Quando verrà dichiarato obsoleto l&#39;editor di posta elettronica classico?**
+**Quando verrà dichiarato obsoleto l&#39;editor di posta elettronica legacy?**
 
-Anche se l’editor classico diventerà obsoleto, al momento non esiste una data specifica. Ma ci sarà un preavviso di _diversi_ mesi prima della deprecazione.
+Anche se l’editor e-mail legacy diventerà obsoleto, al momento non esiste una data specifica. Ci sarà un preavviso di _diversi_ mesi prima della deprecazione.
 
-**In quali programmi è possibile utilizzare le e-mail del nuovo E-mail designer?**
+**In quali programmi è possibile utilizzare le e-mail di Designer?**
 
-Le e-mail del nuovo E-mail designer sono accessibili in tutti i programmi (con l’unica eccezione dei programmi di webinar interattivi). È disponibile anche la clonazione.
+E-mail Le e-mail di Designer sono accessibili in tutti i programmi (con l’unica eccezione dei programmi di webinar interattivi). È disponibile anche la clonazione.
 
-**I nostri modelli per e-mail esistenti funzioneranno nel nuovo designer?**
+**I modelli e-mail dell&#39;editor legacy funzioneranno in E-mail Designer?**
 
-Sì, ma [devono essere importati](/help/marketo/product-docs/email-marketing/email-designer/import-template.md).
+Sì, ma devono essere importati prima. [Scopri come](/help/marketo/product-docs/email-marketing/email-designer/import-template.md){target="_blank"}.
 
-**È possibile spostare facilmente le risorse del nuovo designer in un altro programma?**
+**Posso spostare facilmente le risorse di E-mail Designer in un altro programma?**
 
-Sì.
+Sì!
 
-**È possibile modificare le risorse tramite API nel nuovo E-mail designer?**
+**È possibile modificare le risorse tramite API in E-mail Designer?**
 
-Al momento, la modifica delle risorse tramite API non è supportata nel nuovo E-mail designer.
+Al momento, E-mail Designer non supporta la modifica di risorse tramite API.
 
 **Esiste un modo per applicare elementi di branding (font, loghi e colori)?**
 
@@ -115,13 +115,13 @@ Sì. Puoi creare e gestire le linee guida del brand con [temi del brand](/help/m
 
 **La creazione di moduli per i modelli sarà più personalizzabile e scalabile?**
 
-Sì, assolutamente, più personalizzabile con il nostro editor WYSIWYG (what-you-see-is-what-you-get).
+Sì, i moduli saranno più personalizzabili con il nostro editor WYSIWYG (what-you-see-is-what-you-get).
 
-**Come funziona il processo di creazione di modelli per e-mail nel nuovo designer? È WYSIWYG o richiede la conoscenza di HTML?**
+**Come funziona il processo di creazione del modello di e-mail in E-mail Designer? È WYSIWYG o richiede la conoscenza di HTML?**
 
-È WYSIWYG; la conoscenza di HTML non è necessaria. Puoi creare facilmente modelli nel designer, riducendo la necessità di ricorrere a sviluppatori web esterni. Tuttavia, puoi sempre aggiornare i CSS e modificare singole sezioni tramite HTML.
+È WYSIWYG; la conoscenza di HTML non è necessaria. Puoi creare facilmente modelli in E-mail Designer, riducendo la necessità per gli sviluppatori web esterni. Tuttavia, puoi sempre aggiornare i CSS e modificare singole sezioni tramite HTML.
 
-**Il nuovo E-mail designer supporta il linguaggio AMP?**
+**E-mail Designer supporta la lingua AMP?**
 
 Al momento non supporta AMP.
 
@@ -129,6 +129,6 @@ Al momento non supporta AMP.
 
 Se esegui l’accesso a Marketo Engage tramite [Adobe Experience Cloud](https://experiencecloud.adobe.com/){target="_blank"}, il tuo abbonamento è stato migrato.
 
-**Quali browser è possibile utilizzare con il nuovo E-mail designer?**
+**Quali browser è possibile utilizzare con E-mail Designer?**
 
-Al momento, si consiglia di utilizzare Google Chrome, Apple Safari, Microsoft Edge o Mozilla Firefox.
+Al momento consigliamo di utilizzare Google Chrome, Apple Safari, Microsoft Edge o Mozilla Firefox.
