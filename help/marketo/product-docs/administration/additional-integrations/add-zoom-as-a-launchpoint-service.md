@@ -16,9 +16,9 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: a1d03d3aa38dbc3bac35338fefbd3368c2db5611
 workflow-type: tm+mt
-source-wordcount: '119'
+source-wordcount: '112'
 ht-degree: 4%
 ---
 # Aggiungi [!DNL Zoom] come servizio [!DNL LaunchPoint] {#add-zoom-as-a-launchpoint-service}
@@ -35,33 +35,29 @@ Marketo gestisce la registrazione e la partecipazione a [!DNL Zoom].
 
 1. Nel Marketo personale, fare clic su **[!UICONTROL Admin]**.
 
+1. Fai clic su **[!UICONTROL LaunchPoint]**.
+
    ![](assets/add-zoom-as-a-launchpoint-service-1.png)
 
-1. Fai clic su **[!UICONTROL LaunchPoint]**.
+1. Select **[!UICONTROL New]** e quindi **[!UICONTROL New Service]**.
 
    ![](assets/add-zoom-as-a-launchpoint-service-2.png)
 
-1. Selezionare **[!UICONTROL New]** e quindi **[!UICONTROL New Service]**.
+1. Immetti **[!UICONTROL Display Name]**. In **[!UICONTROL Service]**, selezionare **[!UICONTROL Zoom]**.
 
    ![](assets/add-zoom-as-a-launchpoint-service-3.png)
 
-1. Immetti **[!UICONTROL Display Name]**. In **[!UICONTROL Service]**, selezionare **[!UICONTROL Zoom]**.
+1. Fai clic su **[!UICONTROL Log Into Zoom]**.
 
    ![](assets/add-zoom-as-a-launchpoint-service-4.png)
 
-1. Fai clic su **[!UICONTROL Log Into Zoom]**.
-
-   ![](assets/add-zoom-as-a-launchpoint-service-5.png)
-
 1. Nella finestra di accesso di [!DNL Zoom], immetti le tue credenziali di [!DNL Zoom] e fai clic su **[!UICONTROL Sign in]**.
-
-   ![](assets/add-zoom-as-a-launchpoint-service-6.png)
 
 1. Dopo la chiusura della finestra, fare clic su **[!UICONTROL Create]**.
 
-   ![](assets/add-zoom-as-a-launchpoint-service-7.png)
+   ![](assets/add-zoom-as-a-launchpoint-service-5.png)
 
-L&#39;account [!DNL Zoom] è ora sincronizzato con Marketo e si trova nell&#39;area [!UICONTROL LaunchPoint].
+L&#39;account [!DNL Zoom] è ora sincronizzato con Marketo.
 
 >[!CAUTION]
 >
