@@ -26,9 +26,9 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57f148c56e1d0690db8abdac5ba22dfeed20c35f
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
-source-wordcount: '576'
+source-wordcount: '608'
 ht-degree: 10%
 ---
 # Note sulla versione: novembre 2026 {#release-notes-nov-26}
@@ -52,6 +52,16 @@ Le seguenti funzionalità rientrano nel ciclo di rilascio standard e inizieranno
    <td><strong>Tracciamento e-mail a livello di persona</strong>: le sostituzioni del tracciamento e-mail a livello di persona ti consentono di controllare il tracciamento di messaggi e-mail aperti e clic per una singola persona; supporta i requisiti di consenso e privacy.</td>
    <td>Rilasciato</td>
    <td><a href="/help/marketo/product-docs/administration/email-setup/email-tracking-at-person-level.md" target="_blank">Tracciamento e-mail a livello di persona</a></td>
+  </tr>
+  <tr>
+   <td> </td>
+   <td> </td>
+   <td> </td>
+  </tr>
+  <tr>
+   <td><strong>Abilità di osservabilità</strong>: fai domande in linguaggio semplice per comprendere le attività nell'ambiente Marketo Engage (ad esempio, cosa ha cambiato il campo di una persona, perché una campagna ha agito o meno, ecc.).</td>
+   <td>Rilasciato</td>
+   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/observability.md" target="_blank">Osservabilità</a></td>
   </tr>
   <tr>
    <td> </td>
