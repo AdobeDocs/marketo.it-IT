@@ -26,10 +26,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
+source-git-commit: 6f823ac98e7a64b7fcdd718184b98c2399353037
 workflow-type: tm+mt
-source-wordcount: '608'
-ht-degree: 10%
+source-wordcount: '604'
+ht-degree: 9%
 ---
 # Note sulla versione: novembre 2026 {#release-notes-nov-26}
 
@@ -59,9 +59,9 @@ Le seguenti funzionalità rientrano nel ciclo di rilascio standard e inizieranno
    <td> </td>
   </tr>
   <tr>
-   <td><strong>Abilità di osservabilità</strong>: fai domande in linguaggio semplice per comprendere le attività nell'ambiente Marketo Engage (ad esempio, cosa ha cambiato il campo di una persona, perché una campagna ha agito o meno, ecc.).</td>
+   <td><strong>Abilità Surface Insights</strong>: fai domande in un linguaggio semplice per comprendere i dati di Marketo Engage. Esplora le funzioni di reporting e analisi, l’utilizzo delle risorse e delle campagne e altro ancora.</td>
    <td>Rilasciato</td>
-   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/observability.md" target="_blank">Osservabilità</a></td>
+   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/surface-insights.md" target="_blank">Informazioni sulla superficie</a></td>
   </tr>
   <tr>
    <td> </td>
