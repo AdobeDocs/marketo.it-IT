@@ -4,9 +4,9 @@ title: Agenti chiamabili
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: 44aea0fb30c2793856e910d7ecc638e2e661a6a9
+source-git-commit: bd5f1409b343f2825fa1d66fdf70bc2093514701
 workflow-type: tm+mt
-source-wordcount: '1930'
+source-wordcount: '1964'
 ht-degree: 1%
 ---
 # Agenti chiamabili {#callable-agents}
@@ -98,7 +98,7 @@ Scegli un modello per precompilare le istruzioni, i campi di input e i campi di 
 
 ### Salva come bozza o pubblicazione {#save-as-a-draft-or-publish}
 
-Selezionare **[!UICONTROL Save]** per salvare l&#39;agente come bozza. Le bozze possono essere modificate ma non sono disponibili come passaggi di flusso di Smart Campaign. Selezionare **[!UICONTROL Save and publish]** quando l&#39;agente è pronto. Marketo Engage rende l’agente disponibile come passaggio di flusso e ti riporta all’elenco degli agenti con una conferma della pubblicazione. Seleziona **[!UICONTROL Cancel]** per uscire senza salvare.
+Select **[!UICONTROL Save]** per salvare l&#39;agente come bozza. Le bozze possono essere modificate ma non sono disponibili come passaggi di flusso di Smart Campaign. Select **[!UICONTROL Save and publish]** quando l&#39;agente è pronto. Marketo Engage rende l’agente disponibile come passaggio di flusso e ti riporta all’elenco degli agenti con una conferma della pubblicazione. Uscire da Select **[!UICONTROL Cancel]** senza salvare.
 
 | Stato | Significato | Azione disponibile |
 | --- | --- | --- |
@@ -108,7 +108,7 @@ Selezionare **[!UICONTROL Save]** per salvare l&#39;agente come bozza. Le bozze 
 
 ### Modifica, controlla l’utilizzo o elimina {#edit-check-usage-or-delete}
 
-- Seleziona **[!UICONTROL Edit]** su una bozza per modificarla. **[!UICONTROL Save]** ti mantiene sulla pagina e mostra una conferma di &quot;Agente salvato&quot;. È inoltre possibile selezionare **[!UICONTROL Save and publish]**, **[!UICONTROL Cancel]** o **[!UICONTROL Delete]**.
+- Select **[!UICONTROL Edit]** su una bozza per modificarla. **[!UICONTROL Save]** ti mantiene sulla pagina e mostra una conferma di &quot;Agente salvato&quot;. È inoltre possibile selezionare **[!UICONTROL Save and publish]**, **[!UICONTROL Cancel]** o **[!UICONTROL Delete]**.
 - Gli agenti pubblicati vengono congelati perché le campagne avanzate possono dipendere da essi. Crea un nuovo agente per apportare modifiche.
 - Selezionare **[!UICONTROL Used by]** per vedere quali campagne Smart fanno riferimento a un agente prima di eliminare un agente o di modificarne la configurazione della campagna.
 - Non è possibile eliminare un agente mentre è ancora utilizzato da una campagna avanzata. Rimuovi il passaggio di flusso dell’agente da ciascuna campagna elencata, quindi elimina l’agente.
@@ -140,7 +140,6 @@ Selezionare **[!UICONTROL Save]** per salvare l&#39;agente come bozza. Le bozze 
 | Campi di output | 1-20; ogni deve essere mappata a un campo lead aggiornabile |
 | Nome campo di output | Fino a 64 caratteri; lettere, cifre e caratteri di sottolineatura; inizia con una lettera o un carattere di sottolineatura; univoco |
 | Istruzioni campo di output | Fino a 512 caratteri |
-| Lead per richiesta | Fino a 1.000 lead da Marketo Engage, elaborati in parallelo |
 
 ## Screening dei contenuti e gestione dei dati {#content-screening-and-data-handling}
 
@@ -157,6 +156,8 @@ Quando crei un agente o ne modifichi le istruzioni, Marketo Engage controlla le 
 1. L’agente elabora ogni lead in modo indipendente e restituisce i campi di output configurati.
 1. Marketo Engage scrive i risultati nei campi lead mappati. I campi modificati vengono visualizzati anche come attività standard di modifica del valore dei dati.
 1. La campagna passa al passaggio successivo.
+
+I tempi di elaborazione possono variare in base alla domanda di assistenza. Le richieste in eccesso vengono messe in coda e l&#39;elaborazione può essere rallentata per gestire la domanda in modo equo tra i clienti. In caso di domanda eccezionalmente elevata, le domande possono essere respinte.
 
 Elaborazione asincrona. Il passaggio di flusso attende un risultato fino alla finestra di attesa del passaggio di flusso in Marketo Engage. Se un lead non riesce (ad esempio a causa di un timeout), riceve un’attività di errore e gli altri lead continuano. Ogni risultato viene visualizzato nel registro attività del lead per l&#39;agente chiamabile.
 
@@ -190,7 +191,7 @@ Prima di attivare una campagna per tutti i lead:
 | Impossibile modificare un agente pubblicato. | Gli agenti pubblicati sono congelati. Crea un nuovo agente per apportare modifiche. |
 | Impossibile eliminare un agente. | Rimuovi il relativo passaggio di flusso da ciascuna Smart Campaign elencata come utilizzando l’agente, quindi eliminalo. |
 | Un nome di campo viene segnalato come riservato. | Scegliere un nome di campo di output diverso, ad esempio `qualificationReason`, e salvare di nuovo. |
-| Alcuni lead ricevono un’attività di errore. | Controllare il registro attività del lead. Singoli errori, inclusi timeout o violazioni dei criteri dei contenuti, non influiscono su altri lead. |
+| Alcuni lead ricevono un’attività di errore. | Per informazioni dettagliate sull’errore, consulta il registro attività del lead. Gli errori possono verificarsi a causa di timeout, violazioni dei criteri dei contenuti o una domanda di servizio eccezionalmente elevata. Un errore per un lead non impedisce l’elaborazione di altri lead. |
 | Risultati imprevisti. | Rendi le istruzioni più specifiche, aggiungi esempi, perfeziona le istruzioni sul campo e testa di nuovo con un piccolo set di lead. |
 
 ## Passaggi successivi {#next-steps}
