@@ -6,13 +6,11 @@ TQID: https://experienceleague.adobe.com/ZHly-bUFbbQwoOD-rheE4vfLCihBCplRjT0SNib
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 693
-ht-degree: 3%
-
+source-wordcount: '690'
+ht-degree: 2%
 ---
-
 # Impostare una sandbox per le azioni di Sales Insight {#set-up-a-sales-insight-actions-sandbox}
 
 >[!NOTE]
@@ -41,9 +39,9 @@ Una volta che Actions è abilitato per la tua Sandbox Marketo, dovrai seguire i 
 
 1. Passa a **Amministratore**.
 
-1. Seleziona **Insight vendite**.
+1. Select **Insight di vendita**.
 
-1. Seleziona **Configurazione azioni**.
+1. Configurazione **Azioni** Select.
 
    >[!IMPORTANT]
    >
@@ -77,7 +75,7 @@ Per eseguire le azioni è necessario attivare prima una nuova istanza con un ute
 
 ## Richiedere la conversione dell’istanza delle azioni per renderla compatibile con la sandbox di Salesforce {#request-your-actions-instance-be-converted}
 
-1. Contatta il [Supporto Marketo Engage](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"} per richiedere che la tua nuova istanza delle azioni Sales Insight sia configurata per essere compatibile con Salesforce Sandbox.
+1. Contatta il [Supporto Marketo Engage](https://experienceleague.adobe.com/support/v2/){target="_blank"} per richiedere che la tua nuova istanza delle azioni Sales Insight sia configurata per essere compatibile con Salesforce Sandbox.
 
 1. Verifica che tutto sia configurato correttamente tentando di accedere con il pulsante &quot;Accedi con Salesforce&quot; nella pagina toutapp.com/login.
 

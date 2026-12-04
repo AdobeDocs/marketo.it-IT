@@ -20,9 +20,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '1399'
+source-wordcount: '1396'
 ht-degree: 0%
 ---
 # Diagnostica [!DNL Salesforce] {#salesforce-diagnostics}
@@ -70,7 +70,7 @@ Parte dell&#39;integrazione di [!DNL Salesforce] include una pagina di diagnosti
 **Categoria:** Altro
 **Messaggio:** non può fare riferimento al lead convertito
 **Cosa sta succedendo:** stiamo tentando di accedere a un lead convertito durante la registrazione attività più recente per contatti e lead. Ho visto anche un paio di questi per le piazzole.
-**Procedura di risoluzione dei problemi:** Segnala eventuali istanze di questo al nostro [team di supporto](https://nation.marketo.com/t5/support/ct-p/Support).
+**Procedura di risoluzione dei problemi:** Segnala eventuali istanze di questo al nostro [team di supporto](https://experienceleague.adobe.com/support/v2/).
 
 **Errore:** ENTITY_IS_LOCKED
 **Categoria:** Accesso/Convalida

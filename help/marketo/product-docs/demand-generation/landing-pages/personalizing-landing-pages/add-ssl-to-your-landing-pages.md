@@ -16,10 +16,10 @@ feature_v2:
 subfeature_v2:
   - id: edda586e-0147-48f2-b791-992622a00783
     internal-label: Landing pages
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '867'
-ht-degree: 14%
+source-wordcount: '855'
+ht-degree: 10%
 ---
 # Aggiungere SSL alle pagine di destinazione {#add-ssl-to-your-landing-pages}
 
@@ -41,11 +41,11 @@ Aggiungi automaticamente SSL per tutti gli alias di dominio creati come parte de
 
    ![](assets/add-ssl-to-your-landing-pages-1.png)
 
-1. Seleziona **Pagine di destinazione** dalla struttura. Nella scheda **Regole**, fai clic sull&#39;elenco a discesa **Nuovo** e seleziona **Nuovo alias di dominio**.
+1. Select **Pagine di destinazione** dalla struttura. Nella scheda **Regole**, fai clic sull&#39;elenco a discesa **Nuovo** e seleziona **Nuovo alias di dominio**.
 
    ![](assets/add-ssl-to-your-landing-pages-2.png)
 
-1. Immetti l&#39;_alias di dominio_ e la _pagina predefinita_. Selezionare la casella di controllo **Genera certificato SSL**. Al termine, fai clic su **Crea**.
+1. Immetti l&#39;_alias di dominio_ e la _pagina predefinita_. Select la casella di controllo **Genera certificato SSL**. Al termine, fai clic su **Crea**.
 
    ![](assets/add-ssl-to-your-landing-pages-3.png)
 
@@ -63,7 +63,7 @@ Per abilitare SSL per il dominio predefinito, segui la procedura riportata di se
    >
    >Se lo desideri, puoi anche modificare il nome di dominio qui (è richiesto un dominio valido).
 
-1. Seleziona la casella di controllo &quot;Genera certificato SSL&quot; e fai clic su Salva.
+1. Select seleziona la casella di controllo &quot;Genera certificato SSL&quot; e fai clic su Salva.
 
    ![](assets/add-ssl-to-your-landing-pages-5.png)
 
@@ -75,11 +75,11 @@ Per abilitare SSL per il dominio predefinito, segui la procedura riportata di se
 
 Per abilitare SSL per gli alias di dominio esistenti, segui la procedura riportata di seguito.
 
-1. Dall&#39;area _[!UICONTROL Admin]_, espandere **[!UICONTROL Integration]**&#x200B;nel menu di navigazione a sinistra e selezionare **[!UICONTROL Landing Pages]**.
+1. Dall&#39;area _[!UICONTROL Admin]_, espandere **[!UICONTROL Integration]**nel menu di navigazione a sinistra e selezionare **[!UICONTROL Landing Pages]**.
 
 1. Nella pagina, seleziona la scheda **[!UICONTROL Rules]** in alto.
 
-1. Selezionare la riga dell&#39;alias di dominio che si desidera modificare e fare clic su **[!UICONTROL Add SSL]** nella parte superiore.
+1. Select la riga dell&#39;alias di dominio da modificare e fare clic su **[!UICONTROL Add SSL]** nella parte superiore.
 
    ![Area di amministrazione - Integrazione > Pagine di destinazione - Scheda Regole - seleziona l&#39;alias del dominio](./assets/admin-landing-pages-rules-add-ssl.png){width="800" zoomable="yes"}
 
@@ -123,16 +123,16 @@ Di seguito sono riportati i messaggi di errore che potresti ricevere insieme all
   </tr>
   <tr>
     <td><i>Errore imprevisto durante la creazione di un dominio. Contatta il supporto per assistenza.</i></td>
-    <td>Si è verificato un errore imprevisto. Raccogliere i registri e i dettagli degli errori e inoltrare il problema al <a href="https://nation.marketo.com/t5/support/ct-p/Support" target="_blank">Supporto Marketo</a>.</td>
+    <td>Si è verificato un errore imprevisto. Raccogliere i registri e i dettagli degli errori e inoltrare il problema al <a href="https://experienceleague.adobe.com/support/v2/" target="_blank">Supporto Marketo</a>.</td>
   </tr>
 </tbody></table>
 
 ## Aspetti da considerare {#things-to-note}
 
-* **Mappatura DNS per il dominio in Marketo Engage**: prima di aggiungere domini nell&#39;interfaccia utente, è necessario [mappare i CNAME in un dominio fornito da Marketo](https://experienceleague.adobe.com/it/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}.
+* **Mappatura DNS per il dominio in Marketo Engage**: prima di aggiungere domini nell&#39;interfaccia utente, è necessario [mappare i CNAME in un dominio fornito da Marketo](https://experienceleague.adobe.com/en/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}.
 
-* **SSL personalizzati**: se hai bisogno di un SSL personalizzato, invia un [ticket di supporto](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}. Non utilizzare la casella di controllo self-service per la creazione SSL.
+* **SSL personalizzati**: se hai bisogno di un SSL personalizzato, invia un [ticket di supporto](https://experienceleague.adobe.com/support/v2/){target="_blank"}. Non utilizzare la casella di controllo self-service per la creazione SSL.
 
-* **SSL preesistenti**: durante l&#39;aggiunta di un dominio, il sistema verifica la presenza di SSL preesistenti, che potrebbero essere stati creati manualmente in precedenza. Se si verifica questa convalida, crea il dominio senza selezionare la creazione SSL, che verrà connessa automaticamente. [Contatta il supporto](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"} per ulteriori dettagli o opzioni.
+* **SSL preesistenti**: durante l&#39;aggiunta di un dominio, il sistema verifica la presenza di SSL preesistenti, che potrebbero essere stati creati manualmente in precedenza. Se si verifica questa convalida, crea il dominio senza selezionare la creazione SSL, che verrà connessa automaticamente. [Contatta il supporto](https://experienceleague.adobe.com/support/v2/){target="_blank"} per ulteriori dettagli o opzioni.
 
-* **Eliminazione di domini**: l&#39;eliminazione automatica di un dominio **non** comporta l&#39;eliminazione del certificato SSL. Questo guardrail evita errori degli utenti che determinano la mancanza di certificati SSL in un sito Web. Se desideri rimuovere i certificati SSL, [contatta il supporto](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+* **Eliminazione di domini**: l&#39;eliminazione automatica di un dominio **non** comporta l&#39;eliminazione del certificato SSL. Questo guardrail evita errori degli utenti che determinano la mancanza di certificati SSL in un sito Web. Se desideri rimuovere i certificati SSL, [contatta il supporto](https://experienceleague.adobe.com/support/v2/){target="_blank"}.

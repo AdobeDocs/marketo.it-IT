@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '496'
-ht-degree: 5%
+source-wordcount: '490'
+ht-degree: 2%
 ---
 # Lead per corrispondenza account {#lead-to-account-matching}
 
@@ -58,11 +58,11 @@ Poiché la corrispondenza lead-account Marketo è una funzionalità incorporata 
 
 >[!NOTE]
 >
->Se utilizzi LeanData in Salesforce per la corrispondenza lead-account, Marketo dispone di un’integrazione che sincronizzerà tali corrispondenze con l’istanza Marketo. Per abilitare questa funzionalità, contattare il [Supporto Marketo](https://nation.marketo.com/t5/support/ct-p/Support) Per informazioni su come impostare i dati lean, vedere.
+>Se utilizzi LeanData in Salesforce per la corrispondenza lead-account, Marketo dispone di un’integrazione che sincronizzerà tali corrispondenze con l’istanza Marketo. Per abilitare questa funzionalità, contattare il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/) Per informazioni su come impostare i dati lean, vedere.
 
 ## Utilizzo di LeanData per la corrispondenza lead-account {#using-leandata-for-lead-to-account-matching}
 
-Dopo che il [Supporto Marketo](https://nation.marketo.com/t5/support/ct-p/Support) ha abilitato LeanData per il tuo account, segui i passaggi seguenti per configurarlo.
+Dopo che il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/) ha abilitato LeanData per il tuo account, segui i passaggi seguenti per configurarlo.
 
 1. In Salesforce, fai clic su **[!UICONTROL Setup Home]** nella barra di navigazione a sinistra.
 

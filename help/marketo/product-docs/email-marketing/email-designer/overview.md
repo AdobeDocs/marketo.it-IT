@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '670'
+source-wordcount: '667'
 ht-degree: 34%
 ---
 # Panoramica di E-mail designer {#overview}
@@ -47,7 +47,7 @@ E-mail Designer offre un’alternativa moderna all’editor e-mail legacy, con u
 
 +++Scopri come accedere a E-mail designer
 
-Per accedere a E-mail Designer, è necessario eseguire la migrazione della sottoscrizione Marketo Engage a [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/it/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Se non hai ancora eseguito la migrazione, contatta il team dell&#39;account Adobe (il tuo account manager) o il [supporto Marketo](https://nation.marketo.com/t5/support/ct-p/Support).
+Per accedere a E-mail Designer, è necessario eseguire la migrazione della sottoscrizione Marketo Engage a [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/it/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Se non hai ancora eseguito la migrazione, contatta il team dell&#39;account Adobe (il tuo account manager) o il [supporto Marketo](https://experienceleague.adobe.com/support/v2/).
 
 ### Aggiungere utenti {#add-users}
 

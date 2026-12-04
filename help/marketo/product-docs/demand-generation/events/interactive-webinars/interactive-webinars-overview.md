@@ -21,10 +21,10 @@ feature_v2:
 subfeature_v2:
   - id: ffdd6159-0e10-4a57-8021-94e93bab8183
     internal-label: Event programs
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '555'
-ht-degree: 87%
+source-wordcount: '552'
+ht-degree: 86%
 ---
 # Panoramica dei webinar interattivi {#interactive-webinars-overview}
 
@@ -32,7 +32,7 @@ La funzione dei webinar interattivi è la piattaforma integrata all’interno di
 
 >[!IMPORTANT]
 >
->I webinar interattivi basati su Adobe Connect sono una funzione con integrazione incorporata in Adobe Connect. L’utilizzo dei webinar interattivi sarà soggetto a termini e condizioni aggiuntive. Rivedi il tuo contratto o [contatta Adobe](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"} per informazioni sui termini e le condizioni aggiuntive.
+>I webinar interattivi basati su Adobe Connect sono una funzione con integrazione incorporata in Adobe Connect. L’utilizzo dei webinar interattivi sarà soggetto a termini e condizioni aggiuntive. Rivedi il tuo contratto o [contatta Adobe](https://experienceleague.adobe.com/support/v2/){target="_blank"} per informazioni sui termini e le condizioni aggiuntive.
 
 ## Che cosa sono i webinar interattivi? {#what-is-interactive-webinars}
 

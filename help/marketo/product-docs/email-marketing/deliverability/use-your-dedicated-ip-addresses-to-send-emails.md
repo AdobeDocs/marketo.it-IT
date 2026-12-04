@@ -19,10 +19,10 @@ subfeature_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '452'
-ht-degree: 7%
+source-wordcount: '449'
+ht-degree: 5%
 ---
 # Utilizzare i tuoi indirizzi IP dedicati per inviare e-mail {#use-your-dedicated-ip-addresses-to-send-emails}
 
@@ -51,8 +51,8 @@ Per massimizzare il recapito messaggi a lungo termine, i consulenti di recapito 
 
 >[!TIP]
 >
->Mantenere pulito il database per mantenere elevata la consegna dei messaggi. [Adobe richiede](https://www.adobe.com/it/legal/terms/aup.html) che i clienti inviino comunicazioni di marketing solo a persone che hanno acconsentito/richiesto di ricevere e-mail. Non inviare e-mail non richieste.
+>Mantenere pulito il database per mantenere elevata la consegna dei messaggi. [Adobe richiede](https://www.adobe.com/legal/terms/aup.html) che i clienti inviino comunicazioni di marketing solo a persone che hanno acconsentito/richiesto di ricevere e-mail. Non inviare e-mail non richieste.
 
 >[!CAUTION]
 >
->Se si verifica un numero elevato di mancati recapiti o qualsiasi altro problema, contattare il [supporto Marketo](https://nation.marketo.com/t5/support/ct-p/Support). Per un supporto più mirato per scoprire come mantenere un database pulito e aumentare il coinvolgimento con il programma, i consulenti del recapito e-mail di Marketo possono essere coinvolti in un pacchetto di servizi personalizzati.
+>Se si verifica un numero elevato di mancati recapiti o qualsiasi altro problema, contattare il [supporto Marketo](https://experienceleague.adobe.com/support/v2/). Per un supporto più mirato per scoprire come mantenere un database pulito e aumentare il coinvolgimento con il programma, i consulenti del recapito e-mail di Marketo possono essere coinvolti in un pacchetto di servizi personalizzati.

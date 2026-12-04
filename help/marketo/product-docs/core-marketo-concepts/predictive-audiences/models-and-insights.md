@@ -15,10 +15,10 @@ topic_v2:
     internal-label: Data quality
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '227'
-ht-degree: 5%
+source-wordcount: '224'
+ht-degree: 2%
 ---
 # Modelli e approfondimenti {#models-and-insights}
 
@@ -34,7 +34,7 @@ Passare alla sezione **[!UICONTROL Models and Data Health]** in **[!UICONTROL Pr
 
 ![Immagine Uno](assets/models-and-insights-1.png)
 
-* **Stato apprendimento**: indica se il modello sta eseguendo un addestramento attivo (migliorando le previsioni). L’addestramento viene eseguito automaticamente ogni due settimane. Il completamento di qualsiasi modello _in elaborazione_ potrebbe richiedere fino a 24 ore. Per qualsiasi modello _Non riuscito_, contatta il [Supporto Marketo](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+* **Stato apprendimento**: indica se il modello sta eseguendo un addestramento attivo (migliorando le previsioni). L’addestramento viene eseguito automaticamente ogni due settimane. Il completamento di qualsiasi modello _in elaborazione_ potrebbe richiedere fino a 24 ore. Per qualsiasi modello _Non riuscito_, contatta il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
 * **Stato punteggio**: indica se il modello sta calcolando attivamente le previsioni (percentuali di probabilità) per i membri del programma.
 * **Prestazioni**: categorizzazione dell&#39;integrità del modello in base alla completezza dei dati e alla qualità dei dati (vedere di seguito).
 * **Completezza dati**: percentuale di attributi di dati presenti/completi.

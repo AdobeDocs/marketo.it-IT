@@ -33,10 +33,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '546'
-ht-degree: 75%
+source-wordcount: '540'
+ht-degree: 74%
 ---
 # Informazioni sulle aree di lavoro e sulle partizioni per persone {#understanding-workspaces-and-person-partitions}
 
@@ -44,7 +44,7 @@ ht-degree: 75%
 
 >[!CAUTION]
 >
->La configurazione delle aree di lavoro può essere complessa. Contatta il [Supporto Marketo](https://nation.marketo.com/t5/support/ct-p/Support) per verificare se sono adatti a te.
+>La configurazione delle aree di lavoro può essere complessa. Contatta il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/) per verificare se sono adatti a te.
 
 Le aree di lavoro sono aree separate in Marketo che contengono risorse di marketing come programmi, pagine di destinazione, e-mail e altro ancora. Possono essere utilizzate da più persone. Ogni utente ha accesso a una o più aree di lavoro.
 
@@ -136,7 +136,7 @@ Per spostare delle risorse in una nuova area di lavoro, inseriscile in una carte
 
 ## Partizioni per persone {#person-partitions}
 
-Le partizioni per persone si comportano come database separati. Ogni partizione ha le proprie persone che non vengono deduplicate o mescolate con altre partizioni. Se il tuo caso d&#39;uso aziendale richiede record duplicati con lo stesso indirizzo e-mail, contatta il [supporto Marketo](https://nation.marketo.com/t5/support/ct-p/Support).
+Le partizioni per persone si comportano come database separati. Ogni partizione ha le proprie persone che non vengono deduplicate o mescolate con altre partizioni. Se il tuo caso d&#39;uso aziendale richiede record duplicati con lo stesso indirizzo e-mail, contatta il [supporto Marketo](https://experienceleague.adobe.com/support/v2/).
 
 Puoi assegnare le partizioni per persone alle [aree di lavoro](create-a-new-workspace.md) nelle seguenti configurazioni:
 

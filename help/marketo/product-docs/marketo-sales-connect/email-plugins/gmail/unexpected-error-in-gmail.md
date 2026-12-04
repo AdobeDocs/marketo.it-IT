@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: ab9cc269-26ac-5c58-b645-e0736aefe9f3
     internal-label: Marketo Sales Connect
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '97'
-ht-degree: 18%
+source-wordcount: '94'
+ht-degree: 11%
 ---
 # Errore imprevisto in Gmail {#unexpected-error-in-gmail}
 
@@ -26,4 +26,4 @@ Se ricevi un &quot;Errore imprevisto&quot; in Gmail quando tenti di inviare un�
 
 1. Dopo la disconnessione, fare clic su **[!UICONTROL Connect to Google]**.
 
-   Una volta riconnesso, torna a Gmail e aggiorna la pagina, quindi prova a inviare di nuovo l’e-mail. Se ancora non funziona, [invia un ticket](https://nation.marketo.com/t5/support/ct-p/Support) al nostro team di supporto.
+   Una volta riconnesso, torna a Gmail e aggiorna la pagina, quindi prova a inviare di nuovo l’e-mail. Se ancora non funziona, [invia un ticket](https://experienceleague.adobe.com/support/v2/) al nostro team di supporto.

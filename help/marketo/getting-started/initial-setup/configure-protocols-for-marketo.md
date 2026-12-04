@@ -37,10 +37,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '2192'
-ht-degree: 83%
+source-wordcount: '2186'
+ht-degree: 82%
 ---
 # Configurare i protocolli per Marketo Engage{#configure-protocols-for-marketo-engage}
 
@@ -85,7 +85,7 @@ Ad esempio:
 
 Una volta completato questo processo, avvisa il team marketing.
 
-`4` **Contatta l’[assistenza Adobe](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"} per avviare il processo di provisioning di un certificato SSL.**
+`4` **Contatta l’[assistenza Adobe](https://experienceleague.adobe.com/support/v2/){target="_blank"} per avviare il processo di provisioning di un certificato SSL.**
 
 Questo processo può richiedere fino a tre giorni lavorativi.
 
@@ -295,7 +295,7 @@ Esistono due tipi di allineamento per DMARC: allineamento DKIM ed SPF.
 
   * Configura DMARC per il dominio Return-Path con brand
 
-* Se invii messaggi da Marketo Engage tramite un IP dedicato e non hai già implementato il percorso di ritorno del marchio, oppure non sei sicuro di averlo fatto, apri un ticket con [Supporto Adobe](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+* Se invii messaggi da Marketo Engage tramite un IP dedicato e non hai già implementato il percorso di ritorno del marchio, oppure non sei sicuro di averlo fatto, apri un ticket con [Supporto Adobe](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
 
 * Se invii messaggi da Marketo Engage tramite un pool condiviso di IP, puoi verificare se sei idoneo per gli IP attendibili [applicando qui](https://na-sjg.marketo.com/lp/marketoprivacydemo/Trusted-IP-Sending-Range-Program.html){target="_blank"}. Il Return-Path con brand è offerto gratuitamente a chi invia da IP attendibili di Marketo Engage. Se ricevi l’approvazione per questo programma, contatta l’assistenza Adobe per impostare il Return-Path con brand.
 

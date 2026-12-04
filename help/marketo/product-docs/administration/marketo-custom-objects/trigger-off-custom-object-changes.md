@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '199'
-ht-degree: 9%
+source-wordcount: '196'
+ht-degree: 6%
 ---
 # Disattivare le modifiche all’oggetto personalizzato {#trigger-off-custom-object-changes}
 
@@ -36,7 +36,7 @@ ht-degree: 9%
 >
 >* Come attivatore, non come filtro
 >
->Contattare il [Supporto Marketo](https://nation.marketo.com/t5/support/ct-p/Support) per attivare i trigger di modifica oggetti personalizzati.
+>Contattare il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/) per attivare i trigger di modifica oggetti personalizzati.
 
 Nell’elenco avanzato di una campagna avanzata, puoi attivare un’azione di flusso quando un oggetto personalizzato viene aggiunto a una persona o a un’azienda. Puoi anche creare un elenco avanzato che utilizza come attivatore una _modifica_ in un oggetto personalizzato. Ad esempio, utilizzalo per inviare un’e-mail quando il nome di un corso viene aggiornato.
 

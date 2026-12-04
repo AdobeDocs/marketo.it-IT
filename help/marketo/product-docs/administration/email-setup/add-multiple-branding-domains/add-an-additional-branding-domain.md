@@ -19,10 +19,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '698'
-ht-degree: 18%
+source-wordcount: '683'
+ht-degree: 14%
 ---
 # Aggiungere un ulteriore dominio di branding {#add-an-additional-branding-domain}
 
@@ -52,7 +52,7 @@ Aggiungi un dominio di branding aggiuntivo quando esegui più brand da una singo
 >
 >* _Rendi dominio primario_: imposta questo dominio primario come dominio principale e tutti i messaggi e-mail non inviati esistenti impostati su &quot;Predefinito&quot; e tutti i nuovi messaggi e-mail creati verranno impostati come dominio primario come predefinito. Puoi [sovrascriverlo per ogni e-mail](/help/marketo/product-docs/administration/email-setup/add-multiple-branding-domains/overwrite-primary-domain-for-emails.md){target="_blank"}.
 >
->* _Genera certificato SSL_: è possibile creare un SSL (Secure Sockets Layer) con la creazione del dominio. Il primo dominio di tracciamento avvierà la configurazione una tantum dell’infrastruttura, che potrebbe richiedere alcune ore. Riceverai una notifica al termine dell’operazione e potrai quindi impostare il primo dominio. Per aggiungere SSL ai domini esistenti, contatta il [supporto Marketo](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+>* _Genera certificato SSL_: è possibile creare un SSL (Secure Sockets Layer) con la creazione del dominio. Il primo dominio di tracciamento avvierà la configurazione una tantum dell’infrastruttura, che potrebbe richiedere alcune ore. Riceverai una notifica al termine dell’operazione e potrai quindi impostare il primo dominio. Per aggiungere SSL ai domini esistenti, contatta il [supporto Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
 
 ## Modifica SSL per i domini esistenti
 
@@ -60,7 +60,7 @@ Per abilitare SSL per i domini esistenti, segui la procedura riportata di seguit
 
 1. Dall&#39;area _[!UICONTROL Admin]_, selezionare **[!UICONTROL Email]**.
 
-1. Nella scheda _[!UICONTROL Domain]_&#x200B;selezionare la riga del dominio e fare clic su **[!UICONTROL Add SSL]**.
+1. Nella scheda _[!UICONTROL Domain]_selezionare la riga del dominio e fare clic su **[!UICONTROL Add SSL]**.
 
    ![Amministratore - E-mail - Dominio - Aggiungi SSL](./assets/admin-email-branding-domain-add-ssl.png){width="600"}
 
@@ -98,19 +98,19 @@ Per abilitare SSL per i domini esistenti, segui la procedura riportata di seguit
   </tr>
   <tr>
     <td><i>Errore imprevisto durante la creazione di un dominio. Contatta il supporto per assistenza.</i></td>
-    <td>Si è verificato un errore imprevisto. Raccogli i registri e i dettagli dell'errore e inoltra il problema al <a href="https://nation.marketo.com/t5/support/ct-p/Support" target="_blank">Supporto Marketo</a>.</td>
+    <td>Si è verificato un errore imprevisto. Raccogli i registri e i dettagli dell'errore e inoltra il problema al <a href="https://experienceleague.adobe.com/support/v2/" target="_blank">Supporto Marketo</a>.</td>
   </tr>
 </tbody></table>
 
 ## Aspetti da considerare {#things-to-note}
 
-* **Mappatura DNS per il dominio in Marketo Engage**: prima di aggiungere domini nell&#39;interfaccia utente, è necessario [mappare i CNAME in un dominio fornito da Marketo](https://experienceleague.adobe.com/it/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}.
+* **Mappatura DNS per il dominio in Marketo Engage**: prima di aggiungere domini nell&#39;interfaccia utente, è necessario [mappare i CNAME in un dominio fornito da Marketo](https://experienceleague.adobe.com/en/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}.
 
-* **SSL personalizzati**: se hai bisogno di un SSL personalizzato, invia un [ticket di supporto](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}. Non utilizzare la casella di controllo self-service per la creazione SSL.
+* **SSL personalizzati**: se hai bisogno di un SSL personalizzato, invia un [ticket di supporto](https://experienceleague.adobe.com/support/v2/){target="_blank"}. Non utilizzare la casella di controllo self-service per la creazione SSL.
 
-* **SSL preesistenti**: durante l&#39;aggiunta di un dominio, il sistema verifica la presenza di SSL preesistenti, che potrebbero essere stati creati manualmente in precedenza. Se si verifica questa convalida, creare il dominio senza selezionare la creazione SSL e contattare [Supporto](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"} per farli connettere.
+* **SSL preesistenti**: durante l&#39;aggiunta di un dominio, il sistema verifica la presenza di SSL preesistenti, che potrebbero essere stati creati manualmente in precedenza. Se si verifica questa convalida, creare il dominio senza selezionare la creazione SSL e contattare [Supporto](https://experienceleague.adobe.com/support/v2/){target="_blank"} per farli connettere.
 
-* **Eliminazione di domini**: l&#39;eliminazione automatica di un dominio **non** comporta l&#39;eliminazione del certificato SSL. Questo guardrail evita errori degli utenti che determinano la mancanza di certificati SSL in un sito Web. Se desideri rimuovere i certificati SSL, [contatta il supporto](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+* **Eliminazione di domini**: l&#39;eliminazione automatica di un dominio **non** comporta l&#39;eliminazione del certificato SSL. Questo guardrail evita errori degli utenti che determinano la mancanza di certificati SSL in un sito Web. Se desideri rimuovere i certificati SSL, [contatta il supporto](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
 
 * Se il dominio che aggiungi è elencato come qualsiasi cosa diversa da un CNAME, la possibilità di aggiungere ulteriori domini di tracciamento con brand sarà bloccata. È necessario modificare qualsiasi dominio esistente e assicurarsi che sia un record CNAME e non, ad esempio, un record A. Il pulsante Aggiungi verifica dinamicamente solo la presenza di CNAME.
 
