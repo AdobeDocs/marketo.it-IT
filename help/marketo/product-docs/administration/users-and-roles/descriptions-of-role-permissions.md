@@ -47,13 +47,11 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e8a199f7105f301b7328def28ea172da00285da9
+source-git-commit: b7516e5be62107018699918237adcb7777f71777
 workflow-type: tm+mt
-source-wordcount: 1338
+source-wordcount: '1384'
 ht-degree: 1%
-
 ---
-
 # Descrizioni delle autorizzazioni per il ruolo {#descriptions-of-role-permissions}
 
 Di seguito è riportato un elenco di tutte le autorizzazioni disponibili che puoi assegnare ai tuoi ruoli. Le autorizzazioni sono generalmente associate ad aree funzionali specifiche all’interno di Marketo e possono aiutarti a controllare le aree e le funzionalità a cui i diversi utenti hanno accesso.
@@ -115,7 +113,10 @@ Visualizza e modifica le impostazioni nella sezione Account personale dell’amm
 
 Consente agli utenti con **Solo API** **Ruolo** di accedere alle singole API elencate di seguito.
 
+* Accedere all’API User Management
+* Attiva campagna
 * Approva Assets
+* Disattiva campagna
 * Eseguire campagna
 * Attività di sola lettura
 * Metadati attività di sola lettura
@@ -123,9 +124,13 @@ Consente agli utenti con **Solo API** **Ruolo** di accedere alle singole API ele
 * Campagna di sola lettura
 * Società di sola lettura
 * Oggetto personalizzato di sola lettura
-* Persona di sola lettura
+* Tipo di oggetto personalizzato di sola lettura
 * Account denominato di sola lettura
+* Elenco di account denominati di sola lettura
 * Opportunità di sola lettura
+* Persona di sola lettura
+* Metriche di Platform Insight di sola lettura
+* Regole di reindirizzamento di sola lettura
 * Venditore di sola lettura
 * Attività di lettura/scrittura
 * Metadati attività di lettura/scrittura
@@ -133,10 +138,14 @@ Consente agli utenti con **Solo API** **Ruolo** di accedere alle singole API ele
 * Campagna di lettura/scrittura
 * Società di lettura/scrittura
 * Oggetto personalizzato di lettura/scrittura
-* Persona di lettura/scrittura
 * Account denominato di lettura-scrittura
+* Elenco account denominati di lettura-scrittura
 * Opportunità di lettura/scrittura
+* Persona di lettura/scrittura
+* Regole di reindirizzamento di lettura-scrittura
 * Persona di vendita di lettura/scrittura
+* Campo personalizzato schema di lettura-scrittura
+* Campo standard schema di lettura-scrittura
 
 ## Accedere ad Analytics {#access-analytics}
 
@@ -158,53 +167,53 @@ Consente agli utenti di accedere alle presentazioni del Calendario: consente la 
 Consente agli utenti di accedere alla scheda Design Studio e alla visualizzazione della struttura, ma non ai dettagli.
 
 * Accedi all’e-mail
-   * Modifica e-mail: consente agli utenti di modificare, creare e clonare le e-mail
-      * Creare e modificare e-mail operative: consente agli utenti di creare e/o modificare e-mail operative. Vedere: [Rendere operativa un&#39;e-mail](/help/marketo/product-docs/email-marketing/general/functions-in-the-editor/make-an-email-operational.md)
+  * Modifica e-mail: consente agli utenti di modificare, creare e clonare le e-mail
+    * Creare e modificare e-mail operative: consente agli utenti di creare e/o modificare e-mail operative. Vedere: [Rendere operativa un&#39;e-mail](/help/marketo/product-docs/email-marketing/general/functions-in-the-editor/make-an-email-operational.md)
 
-      * Approva e-mail: consente agli utenti di approvare le e-mail.
-      * Elimina e-mail: consente agli utenti di eliminare le e-mail.
-      * Imposta dominio con marchio: consente agli utenti di lavorare con i domini di branding. Vedere: [Aggiungi un dominio di branding aggiuntivo](/help/marketo/product-docs/administration/email-setup/add-multiple-branding-domains/add-an-additional-branding-domain.md)
+    * Approva e-mail: consente agli utenti di approvare le e-mail.
+    * Elimina e-mail: consente agli utenti di eliminare le e-mail.
+    * Imposta dominio con marchio: consente agli utenti di lavorare con i domini di branding. Vedere: [Aggiungi un dominio di branding aggiuntivo](/help/marketo/product-docs/administration/email-setup/add-multiple-branding-domains/add-an-additional-branding-domain.md)
 
 * Accedi al modello di e-mail
 
-   * Approva modello e-mail
-   * Elimina modello e-mail
-   * Modifica modello e-mail: modifica, crea e clona modelli e-mail
+  * Approva modello e-mail
+  * Elimina modello e-mail
+  * Modifica modello e-mail: modifica, crea e clona modelli e-mail
 
 * Modulo di accesso
 
-   * Approva modulo
-   * Elimina modulo
-   * Modifica modulo: modificare, creare e clonare moduli
+  * Approva modulo
+  * Elimina modulo
+  * Modifica modulo: modificare, creare e clonare moduli
 
 * Accedi a immagine
 
-   * Elimina immagine
-   * Carica immagine
+  * Elimina immagine
+  * Carica immagine
 
 * Accedi alla pagina di destinazione
 
-   * Approva pagina di destinazione
-   * Elimina pagina di destinazione
-   * Modifica pagina di destinazione: modifica, crea e clona le pagine di destinazione
+  * Approva pagina di destinazione
+  * Elimina pagina di destinazione
+  * Modifica pagina di destinazione: modifica, crea e clona le pagine di destinazione
 
 * Accedi al modello della pagina di destinazione
 
-   * Approva modello pagina di destinazione
-   * Elimina modello pagina di destinazione
-   * Modifica modello pagina di destinazione: modifica, crea e clona modelli di pagina di destinazione
+  * Approva modello pagina di destinazione
+  * Elimina modello pagina di destinazione
+  * Modifica modello pagina di destinazione: modifica, crea e clona modelli di pagina di destinazione
 
 * Snippet di accesso
 
-   * Approva snippet
-   * Elimina snippet
-   * Modifica snippet
+  * Approva snippet
+  * Elimina snippet
+  * Modifica snippet
 
 * Accedi all’app social
 
-   * Approva app social
-   * Elimina app social
-   * Modifica app social
+  * Approva app social
+  * Elimina app social
+  * Modifica app social
 
 ## Database di Access {#access-database}
 
@@ -212,14 +221,14 @@ Visualizzare il database e visualizzare e modificare gli elenchi smart/static.
 
 * Segmentazione degli accessi
 
-   * Approva segmentazione
-   * Elimina segmentazione
-   * Modifica segmentazione
+  * Approva segmentazione
+  * Elimina segmentazione
+  * Modifica segmentazione
 
 * Eliminare persona
 * Crea elenco
-   * Accesso per creare una risorsa elenco nelle attività di database e marketing
-   * Accesso per creare una risorsa di elenco avanzato in attività di database e marketing
+  * Accesso per creare una risorsa elenco nelle attività di database e marketing
+  * Accesso per creare una risorsa di elenco avanzato in attività di database e marketing
 * Elimina elenco
 * Modifica persona: impedisce la modifica manuale e l’esecuzione di passaggi a flusso singolo; è comunque possibile modificare le persone eseguendo campagne su di esse
 * Esporta persona - Esporta i fogli di calcolo dagli elenchi del database
@@ -236,15 +245,15 @@ Visualizza la scheda Attività di marketing, le campagne e le cartelle delle cam
 
 * Accedi al messaggio SMS
 
-   * Approva messaggio SMS
-   * Elimina messaggio SMS
-   * Modifica messaggio SMS
+  * Approva messaggio SMS
+  * Elimina messaggio SMS
+  * Modifica messaggio SMS
 
 * Accedi alle notifiche push
 
-   * Approva notifica push
-   * Elimina notifica push
-   * Modifica notifica push
+  * Approva notifica push
+  * Elimina notifica push
+  * Modifica notifica push
 
 * Riconoscimenti accesso
 * Attiva campagna trigger
