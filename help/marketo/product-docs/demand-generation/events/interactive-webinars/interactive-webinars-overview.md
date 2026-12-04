@@ -32,7 +32,7 @@ La funzione dei webinar interattivi è la piattaforma integrata all’interno di
 
 >[!IMPORTANT]
 >
->I webinar interattivi basati su Adobe Connect sono una funzione con integrazione incorporata in Adobe Connect. L’utilizzo dei webinar interattivi sarà soggetto a termini e condizioni aggiuntive. Rivedi il tuo contratto o [contatta Adobe](https://experienceleague.adobe.com/support/v2/){target="_blank"} per informazioni sui termini e le condizioni aggiuntive.
+>I webinar interattivi basati su Adobe Connect sono una funzione con integrazione incorporata in Adobe Connect. L’utilizzo dei webinar interattivi sarà soggetto a termini e condizioni aggiuntive. Rivedi il tuo contratto o [contatta Adobe](https://experienceleague.adobe.com/support/v2/?lang=it){target="_blank"} per informazioni sui termini e le condizioni aggiuntive.
 
 ## Che cosa sono i webinar interattivi? {#what-is-interactive-webinars}
 

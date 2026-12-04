@@ -52,7 +52,7 @@ Scopri come creare un campo personalizzato in Marketo Engage per archiviare e ac
 
    >[!NOTE]
    >
-   >Anche se non sei in grado di selezionare l&#39;oggetto _Company_ da solo, puoi richiederlo contattando il [supporto Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+   >Anche se non sei in grado di selezionare l&#39;oggetto _Company_ da solo, puoi richiederlo contattando il [supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it){target="_blank"}.
 
 1. Scegliere il campo _[!UICONTROL Type]_. Questo cambierà il modo in cui viene riprodotto negli elenchi avanzati e nei moduli in Marketo.
 

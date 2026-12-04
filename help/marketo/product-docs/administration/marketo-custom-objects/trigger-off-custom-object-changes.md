@@ -36,7 +36,7 @@ ht-degree: 6%
 >
 >* Come attivatore, non come filtro
 >
->Contattare il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/) per attivare i trigger di modifica oggetti personalizzati.
+>Contattare il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it) per attivare i trigger di modifica oggetti personalizzati.
 
 Nell’elenco avanzato di una campagna avanzata, puoi attivare un’azione di flusso quando un oggetto personalizzato viene aggiunto a una persona o a un’azienda. Puoi anche creare un elenco avanzato che utilizza come attivatore una _modifica_ in un oggetto personalizzato. Ad esempio, utilizzalo per inviare un’e-mail quando il nome di un corso viene aggiornato.
 

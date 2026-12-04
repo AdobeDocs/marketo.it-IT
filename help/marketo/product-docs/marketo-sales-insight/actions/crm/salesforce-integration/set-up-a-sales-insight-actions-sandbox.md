@@ -75,7 +75,7 @@ Per eseguire le azioni è necessario attivare prima una nuova istanza con un ute
 
 ## Richiedere la conversione dell’istanza delle azioni per renderla compatibile con la sandbox di Salesforce {#request-your-actions-instance-be-converted}
 
-1. Contatta il [Supporto Marketo Engage](https://experienceleague.adobe.com/support/v2/){target="_blank"} per richiedere che la tua nuova istanza delle azioni Sales Insight sia configurata per essere compatibile con Salesforce Sandbox.
+1. Contatta il [Supporto Marketo Engage](https://experienceleague.adobe.com/support/v2/?lang=it){target="_blank"} per richiedere che la tua nuova istanza delle azioni Sales Insight sia configurata per essere compatibile con Salesforce Sandbox.
 
 1. Verifica che tutto sia configurato correttamente tentando di accedere con il pulsante &quot;Accedi con Salesforce&quot; nella pagina toutapp.com/login.
 

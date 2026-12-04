@@ -64,7 +64,7 @@ La segmentazione ti consente di raggruppare le persone in profili distinti per i
    >
    >Il numero totale di segmenti che puoi creare in una segmentazione dipende dal numero e dal tipo di filtri utilizzati e anche dalla complessità della logica dei segmenti. Anche se è possibile creare fino a 100 segmenti utilizzando campi standard, l’utilizzo di altri tipi di filtri può aumentare la complessità e la segmentazione potrebbe non essere approvata. Alcuni esempi sono: campi personalizzati, membri di un elenco, campi del proprietario del lead e fasi dei ricavi.
    >
-   >Se ricevi un messaggio di errore durante l&#39;approvazione e hai bisogno di assistenza per ridurre la complessità della segmentazione, contatta il [supporto Marketo](https://experienceleague.adobe.com/support/v2/).
+   >Se ricevi un messaggio di errore durante l&#39;approvazione e hai bisogno di assistenza per ridurre la complessità della segmentazione, contatta il [supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it).
 
 1. Trascina e rilascia i segmenti per modificarne l’ordine. Al termine, fai clic su **[!UICONTROL Create]**.
 

@@ -27,7 +27,7 @@ ht-degree: 3%
 
 >[!PREREQUISITES]
 >
->* Verificare con il team dell&#39;account Adobe (il proprio account manager) che le azioni MSI siano state abilitate per l&#39;account Marketo Engage. Se non si dispone di un account manager, contattare il [supporto Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+>* Verificare con il team dell&#39;account Adobe (il proprio account manager) che le azioni MSI siano state abilitate per l&#39;account Marketo Engage. Se non si dispone di un account manager, contattare il [supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it){target="_blank"}.
 >* È necessario configurare la sincronizzazione Marketo/Salesforce.
 
 <table>

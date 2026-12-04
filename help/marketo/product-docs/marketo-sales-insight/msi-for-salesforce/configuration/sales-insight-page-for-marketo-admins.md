@@ -101,7 +101,7 @@ Se abilitata, gli utenti MSI possono visualizzare il proprio feed lead in un fee
 
 **Scadenza token:**
 
-La scadenza del token è controllata in Feature Manager. Per attivarlo o disattivarlo, contattare il [supporto Marketo](https://experienceleague.adobe.com/support/v2/). Se abilitati, tutti i token Marketo scadono entro 10 minuti. Se disabilitati, i token Marketo non scadranno.
+La scadenza del token è controllata in Feature Manager. Per attivarlo o disattivarlo, contattare il [supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it). Se abilitati, tutti i token Marketo scadono entro 10 minuti. Se disabilitati, i token Marketo non scadranno.
 
 I token generati prima dell’abilitazione della scadenza del token non avranno un tempo di scadenza per la convalida, pertanto non scadranno anche se la funzione è attualmente abilitata.
 

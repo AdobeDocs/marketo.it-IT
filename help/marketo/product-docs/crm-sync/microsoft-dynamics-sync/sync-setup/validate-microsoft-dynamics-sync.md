@@ -26,7 +26,7 @@ ht-degree: 2%
 
 >[!CAUTION]
 >
->Se Multi-Factor Authentication (MFA) è abilitato per la sincronizzazione di [!DNL Dynamics], è necessario disattivarlo affinché [!DNL Dynamics] possa essere sincronizzato correttamente con Marketo. Per ulteriori informazioni, contattare [Supporto Marketo](https://experienceleague.adobe.com/support/v2/).
+>Se Multi-Factor Authentication (MFA) è abilitato per la sincronizzazione di [!DNL Dynamics], è necessario disattivarlo affinché [!DNL Dynamics] possa essere sincronizzato correttamente con Marketo. Per ulteriori informazioni, contattare [Supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it).
 
 ## Eseguire Convalida sincronizzazione in Marketo {#run-validate-sync-in-marketo}
 

@@ -47,7 +47,7 @@ E-mail Designer offre un’alternativa moderna all’editor e-mail legacy, con u
 
 +++Scopri come accedere a E-mail designer
 
-Per accedere a E-mail Designer, è necessario eseguire la migrazione della sottoscrizione Marketo Engage a [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/it/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Se non hai ancora eseguito la migrazione, contatta il team dell&#39;account Adobe (il tuo account manager) o il [supporto Marketo](https://experienceleague.adobe.com/support/v2/).
+Per accedere a E-mail Designer, è necessario eseguire la migrazione della sottoscrizione Marketo Engage a [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/it/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Se non hai ancora eseguito la migrazione, contatta il team dell&#39;account Adobe (il tuo account manager) o il [supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it).
 
 ### Aggiungere utenti {#add-users}
 

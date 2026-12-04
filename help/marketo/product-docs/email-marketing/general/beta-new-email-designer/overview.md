@@ -42,7 +42,7 @@ Ti diamo il benvenuto nel nuovo E-mail designer di Adobe Marketo Engage.
 
 >[!PREREQUISITES]
 >
->Per accedere al nuovo e-mail designer, la sottoscrizione a Marketo Engage deve essere migrata a [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/it/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Se il tuo abbonamento non è ancora stato migrato e desideri velocizzarne il processo, contatta il team di Adobe Account (il tuo account manager) o l’[assistenza Marketo](https://experienceleague.adobe.com/support/v2/).
+>Per accedere al nuovo e-mail designer, la sottoscrizione a Marketo Engage deve essere migrata a [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/it/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Se il tuo abbonamento non è ancora stato migrato e desideri velocizzarne il processo, contatta il team di Adobe Account (il tuo account manager) o l’[assistenza Marketo](https://experienceleague.adobe.com/support/v2/?lang=it).
 
 Il nuovo E-mail Designer è l’innovazione più recente di Marketo Engage, che offre un’esperienza rinnovata di creazione di modelli e-mail e e-mail per migliorare produttività ed efficienza attraverso un editor visivo drag-and-drop con modelli standard preconfigurati. Così puoi creare facilmente modelli per e-mail personalizzati senza i costi associati a fornitori esterni.
 

@@ -44,7 +44,7 @@ ht-degree: 74%
 
 >[!CAUTION]
 >
->La configurazione delle aree di lavoro può essere complessa. Contatta il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/) per verificare se sono adatti a te.
+>La configurazione delle aree di lavoro può essere complessa. Contatta il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it) per verificare se sono adatti a te.
 
 Le aree di lavoro sono aree separate in Marketo che contengono risorse di marketing come programmi, pagine di destinazione, e-mail e altro ancora. Possono essere utilizzate da più persone. Ogni utente ha accesso a una o più aree di lavoro.
 
@@ -136,7 +136,7 @@ Per spostare delle risorse in una nuova area di lavoro, inseriscile in una carte
 
 ## Partizioni per persone {#person-partitions}
 
-Le partizioni per persone si comportano come database separati. Ogni partizione ha le proprie persone che non vengono deduplicate o mescolate con altre partizioni. Se il tuo caso d&#39;uso aziendale richiede record duplicati con lo stesso indirizzo e-mail, contatta il [supporto Marketo](https://experienceleague.adobe.com/support/v2/).
+Le partizioni per persone si comportano come database separati. Ogni partizione ha le proprie persone che non vengono deduplicate o mescolate con altre partizioni. Se il tuo caso d&#39;uso aziendale richiede record duplicati con lo stesso indirizzo e-mail, contatta il [supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it).
 
 Puoi assegnare le partizioni per persone alle [aree di lavoro](create-a-new-workspace.md) nelle seguenti configurazioni:
 

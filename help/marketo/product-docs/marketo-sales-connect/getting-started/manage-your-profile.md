@@ -35,7 +35,7 @@ Qui puoi aggiornare il tuo nome e/o la tua password.
 
 >[!NOTE]
 >
->Il tuo indirizzo e-mail è impostato per essere visualizzato solo. Se è necessario modificare anche questa impostazione, contatta il [supporto Marketo](https://experienceleague.adobe.com/support/v2/).
+>Il tuo indirizzo e-mail è impostato per essere visualizzato solo. Se è necessario modificare anche questa impostazione, contatta il [supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it).
 
 È inoltre possibile modificare la password in questa sezione. I passaggi sono descritti in questo documento.
 

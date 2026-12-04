@@ -18,4 +18,4 @@ ht-degree: 29%
 ---
 # Non posso più entrare nel mio account. Cosa devo fare? {#i-got-locked-out-of-my-account-what-do-i-do}
 
-Se hai superato il numero di tentativi di accesso, verrai escluso dal tuo account. Contatta il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/#) per assistenza nell&#39;ottenere lo sblocco.
+Se hai superato il numero di tentativi di accesso, verrai escluso dal tuo account. Contatta il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it#) per assistenza nell&#39;ottenere lo sblocco.

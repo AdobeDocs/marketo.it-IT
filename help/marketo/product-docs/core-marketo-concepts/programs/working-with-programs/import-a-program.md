@@ -63,7 +63,7 @@ Un programma può essere importato da un abbonamento Marketo Engage a un altro. 
    >
    >* Importazione programmi è disponibile solo per gli utenti che dispongono di ruoli con l&#39;autorizzazione Importazione programmi abilitata. Ulteriori informazioni sulla gestione di [ruoli utente e autorizzazioni](/help/marketo/product-docs/administration/users-and-roles/managing-user-roles-and-permissions.md){target="_blank"}.
    >
-   >* Per collegare un account sandbox al tuo abbonamento live, contatta il [supporto Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+   >* Per collegare un account sandbox al tuo abbonamento live, contatta il [supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it){target="_blank"}.
 
 1. Select a Marketo **[!UICONTROL Subscription]** e un programma da importare. Fai clic su **[!UICONTROL Next]**.
 

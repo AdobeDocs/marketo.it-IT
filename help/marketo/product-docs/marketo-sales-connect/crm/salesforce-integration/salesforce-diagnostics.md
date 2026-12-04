@@ -65,7 +65,7 @@ Parte dell&#39;integrazione di [!DNL Salesforce] include una pagina di diagnosti
 **Categoria:** Altro
 **Messaggio:** non può fare riferimento al lead convertito
 **Cosa sta succedendo:** stiamo tentando di accedere a un lead convertito durante la registrazione attività più recente per contatti e lead. Ho visto anche un paio di questi per le piazzole.
-**Procedura di risoluzione dei problemi:** Segnala eventuali istanze di questo al nostro [team di supporto](https://experienceleague.adobe.com/support/v2/).
+**Procedura di risoluzione dei problemi:** Segnala eventuali istanze di questo al nostro [team di supporto](https://experienceleague.adobe.com/support/v2/?lang=it).
 
 <br> 
 

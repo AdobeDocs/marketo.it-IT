@@ -41,4 +41,4 @@ Se disponi di un’identità e-mail non verificata, segui i passaggi indicati di
 
 >[!NOTE]
 >
->Se non ricevi l’e-mail di verifica, controlla la cartella di posta indesiderata. In caso contrario, contattare il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/).
+>Se non ricevi l’e-mail di verifica, controlla la cartella di posta indesiderata. In caso contrario, contattare il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it).

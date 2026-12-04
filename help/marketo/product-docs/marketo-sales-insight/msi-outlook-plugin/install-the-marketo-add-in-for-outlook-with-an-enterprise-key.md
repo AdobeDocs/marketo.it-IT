@@ -21,7 +21,7 @@ ht-degree: 1%
 ---
 # Installare il componente aggiuntivo Marketo per [!DNL Outlook] con una chiave Enterprise {#install-the-marketo-add-in-for-outlook-with-an-enterprise-key}
 
-Spesso i rappresentanti commerciali non dispongono di privilegi amministrativi sui notebook e i loro team IT sono responsabili dell&#39;installazione di tutto il software in remoto. Il componente aggiuntivo Marketo per Outlook può essere installato in questo modo utilizzando la chiave Enterprise, disponibile nella sezione Sales Insight di Admin. Se non trovi il pulsante Visualizza chiave Enterprise, contatta il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/) per abilitarlo.
+Spesso i rappresentanti commerciali non dispongono di privilegi amministrativi sui notebook e i loro team IT sono responsabili dell&#39;installazione di tutto il software in remoto. Il componente aggiuntivo Marketo per Outlook può essere installato in questo modo utilizzando la chiave Enterprise, disponibile nella sezione Sales Insight di Admin. Se non trovi il pulsante Visualizza chiave Enterprise, contatta il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it) per abilitarlo.
 
 >[!PREREQUISITES]
 >

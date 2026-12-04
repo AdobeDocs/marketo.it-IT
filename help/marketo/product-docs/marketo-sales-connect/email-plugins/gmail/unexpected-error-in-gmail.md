@@ -26,4 +26,4 @@ Se ricevi un &quot;Errore imprevisto&quot; in Gmail quando tenti di inviare un�
 
 1. Dopo la disconnessione, fare clic su **[!UICONTROL Connect to Google]**.
 
-   Una volta riconnesso, torna a Gmail e aggiorna la pagina, quindi prova a inviare di nuovo l’e-mail. Se ancora non funziona, [invia un ticket](https://experienceleague.adobe.com/support/v2/) al nostro team di supporto.
+   Una volta riconnesso, torna a Gmail e aggiorna la pagina, quindi prova a inviare di nuovo l’e-mail. Se ancora non funziona, [invia un ticket](https://experienceleague.adobe.com/support/v2/?lang=it) al nostro team di supporto.

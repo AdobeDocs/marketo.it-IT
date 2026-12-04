@@ -22,4 +22,4 @@ Non abbiamo ricevuto l&#39;e-mail di verifica?
 
 Innanzitutto, assicurati che non si trovi nella cartella di posta indesiderata.
 
-Se l&#39;e-mail non viene trovata, contattare il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/).
+Se l&#39;e-mail non viene trovata, contattare il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it).

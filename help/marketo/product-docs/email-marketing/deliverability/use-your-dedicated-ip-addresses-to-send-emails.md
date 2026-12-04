@@ -51,8 +51,8 @@ Per massimizzare il recapito messaggi a lungo termine, i consulenti di recapito 
 
 >[!TIP]
 >
->Mantenere pulito il database per mantenere elevata la consegna dei messaggi. [Adobe richiede](https://www.adobe.com/legal/terms/aup.html) che i clienti inviino comunicazioni di marketing solo a persone che hanno acconsentito/richiesto di ricevere e-mail. Non inviare e-mail non richieste.
+>Mantenere pulito il database per mantenere elevata la consegna dei messaggi. [Adobe richiede](https://www.adobe.com/it/legal/terms/aup.html) che i clienti inviino comunicazioni di marketing solo a persone che hanno acconsentito/richiesto di ricevere e-mail. Non inviare e-mail non richieste.
 
 >[!CAUTION]
 >
->Se si verifica un numero elevato di mancati recapiti o qualsiasi altro problema, contattare il [supporto Marketo](https://experienceleague.adobe.com/support/v2/). Per un supporto più mirato per scoprire come mantenere un database pulito e aumentare il coinvolgimento con il programma, i consulenti del recapito e-mail di Marketo possono essere coinvolti in un pacchetto di servizi personalizzati.
+>Se si verifica un numero elevato di mancati recapiti o qualsiasi altro problema, contattare il [supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it). Per un supporto più mirato per scoprire come mantenere un database pulito e aumentare il coinvolgimento con il programma, i consulenti del recapito e-mail di Marketo possono essere coinvolti in un pacchetto di servizi personalizzati.

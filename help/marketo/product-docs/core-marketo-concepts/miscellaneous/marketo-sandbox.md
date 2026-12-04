@@ -49,7 +49,7 @@ Non è possibile sincronizzare una sandbox di Marketo con il CRM regolare se è 
 
 ## Copia istanza {#instance-copy}
 
-Puoi inviare un caso di supporto richiedendo una copia dell’istanza una tantum per riempire la sandbox. La copia dell&#39;istanza non riporterà _tutto_. Contattare il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/) per ulteriori dettagli.
+Puoi inviare un caso di supporto richiedendo una copia dell’istanza una tantum per riempire la sandbox. La copia dell&#39;istanza non riporterà _tutto_. Contattare il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it) per ulteriori dettagli.
 
 >[!NOTE]
 >

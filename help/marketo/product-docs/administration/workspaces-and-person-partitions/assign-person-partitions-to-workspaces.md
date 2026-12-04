@@ -35,7 +35,7 @@ Per modificare le assegnazioni di partizioni persona e area di lavoro, attenersi
 
 >[!CAUTION]
 >
->Le aree di lavoro e le partizioni delle persone possono essere complesse. Contatta il [supporto Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"} per assistenza nella configurazione.
+>Le aree di lavoro e le partizioni delle persone possono essere complesse. Contatta il [supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it){target="_blank"} per assistenza nella configurazione.
 
 1. Nel Marketo personale, fare clic su **[!UICONTROL Admin]**.
 

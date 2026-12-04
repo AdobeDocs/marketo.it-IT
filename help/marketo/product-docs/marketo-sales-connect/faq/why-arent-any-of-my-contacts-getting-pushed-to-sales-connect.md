@@ -18,4 +18,4 @@ ht-degree: 12%
 ---
 # Perché nessuno dei miei contatti viene inviato a [!DNL Sales Connect]? {#why-arent-any-of-my-contacts-getting-pushed-to-sales-connect}
 
-Se non è stato eseguito il push di alcun contatto, è possibile che la connessione [!DNL Salesforce] non sia valida. Vai alle [[!DNL Salesforce] impostazioni](https://toutapp.com/login) e disconnettiti, quindi riconnettiti. Concedi circa 20 minuti per il ripristino completo. Se il valore è ancora zero, [invia un caso](https://experienceleague.adobe.com/support/v2/#) al supporto tecnico.
+Se non è stato eseguito il push di alcun contatto, è possibile che la connessione [!DNL Salesforce] non sia valida. Vai alle [[!DNL Salesforce] impostazioni](https://toutapp.com/login) e disconnettiti, quindi riconnettiti. Concedi circa 20 minuti per il ripristino completo. Se il valore è ancora zero, [invia un caso](https://experienceleague.adobe.com/support/v2/?lang=it#) al supporto tecnico.

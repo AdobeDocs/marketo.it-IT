@@ -49,4 +49,4 @@ Ecco come aggiungere sottodomini ai domini principali in [!UICONTROL Account Set
 
    >[!NOTE]
    >
-   >Se desideri aggiungere _domini primari_ al tuo account, contatta il [supporto Marketo](https://experienceleague.adobe.com/support/v2/).
+   >Se desideri aggiungere _domini primari_ al tuo account, contatta il [supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it).

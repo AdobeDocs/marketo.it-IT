@@ -42,7 +42,7 @@ I passaggi seguenti devono essere eseguiti _nell&#39;account Demandbase_.
 
 1. Utilizzando l&#39;icona _copia_, copia la stringa del token API nella parte inferiore della pagina.
 
-1. Invia un ticket con [Supporto Marketo](https://experienceleague.adobe.com/support/v2/) e fornisci la stringa token API per attivare l&#39;integrazione Demandbase.
+1. Invia un ticket con [Supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it) e fornisci la stringa token API per attivare l&#39;integrazione Demandbase.
 
 >[!NOTE]
 >

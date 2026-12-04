@@ -56,4 +56,4 @@ Ora puoi [aggiungere altri domini di branding](/help/marketo/product-docs/admini
 
 >[!NOTE]
 >
->Se devi aggiornare o rimuovere un SSL esistente, contatta il [supporto Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+>Se devi aggiornare o rimuovere un SSL esistente, contatta il [supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it){target="_blank"}.

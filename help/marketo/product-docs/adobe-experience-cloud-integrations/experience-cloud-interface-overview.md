@@ -70,7 +70,7 @@ Fai clic sull&#39;icona del tuo profilo per cambiare la lingua o altre preferenz
 
 **Impossibile accedere a [!DNL Marketo Engage] tramite l&#39;interfaccia Experience Cloud. Quale potrebbe essere il problema?**
 
-Se è possibile accedere a Adobe Experience Cloud, ma viene visualizzato l&#39;errore &quot;Impossibile caricare la pagina&quot;, il problema potrebbe essere sul lato [!DNL Marketo Engage]. Contatta il [supporto Marketo](https://experienceleague.adobe.com/support/v2/) per assistenza.
+Se è possibile accedere a Adobe Experience Cloud, ma viene visualizzato l&#39;errore &quot;Impossibile caricare la pagina&quot;, il problema potrebbe essere sul lato [!DNL Marketo Engage]. Contatta il [supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it) per assistenza.
 
 **Dove sono finiti Cronologia utenti, Ricerca globale, Notifiche Marketo e barra delle applicazioni?**
 

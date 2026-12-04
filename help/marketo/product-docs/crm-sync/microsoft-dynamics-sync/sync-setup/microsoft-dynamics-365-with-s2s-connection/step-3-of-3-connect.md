@@ -34,7 +34,7 @@ Passaggio finale della sincronizzazione.
 
 >[!IMPORTANT]
 >
->Se si esegue l&#39;aggiornamento da Autenticazione di base a [!DNL OAuth], è necessario contattare il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/) per ricevere assistenza nell&#39;aggiornamento dei parametri aggiuntivi. Se si abilita questa funzionalità, la sincronizzazione verrà temporaneamente interrotta finché non verranno immesse nuove credenziali e la sincronizzazione non verrà riabilitata. Se desideri ripristinare la modalità di autenticazione precedente, la funzione può essere disabilitata (fino ad aprile 2022).
+>Se si esegue l&#39;aggiornamento da Autenticazione di base a [!DNL OAuth], è necessario contattare il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it) per ricevere assistenza nell&#39;aggiornamento dei parametri aggiuntivi. Se si abilita questa funzionalità, la sincronizzazione verrà temporaneamente interrotta finché non verranno immesse nuove credenziali e la sincronizzazione non verrà riabilitata. Se desideri ripristinare la modalità di autenticazione precedente, la funzione può essere disabilitata (fino ad aprile 2022).
 
 >[!NOTE]
 >

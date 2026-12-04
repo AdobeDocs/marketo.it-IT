@@ -37,4 +37,4 @@ Segui questi semplici passaggi per disabilitare la sincronizzazione di [!DNL MS 
 
    >[!NOTE]
    >
-   >Se non trovi un pulsante [!UICONTROL Disable Sync] nella tua istanza, contatta il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/).
+   >Se non trovi un pulsante [!UICONTROL Disable Sync] nella tua istanza, contatta il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it).

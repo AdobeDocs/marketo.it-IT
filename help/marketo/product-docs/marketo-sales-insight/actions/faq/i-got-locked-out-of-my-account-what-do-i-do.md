@@ -17,4 +17,4 @@ ht-degree: 34%
 ---
 # Non posso più entrare nel mio account. Cosa devo fare? {#i-got-locked-out-of-my-account-what-do-i-do}
 
-Al momento, l&#39;unico modo per sbloccare il tuo account è contattare il [supporto Marketo](https://experienceleague.adobe.com/support/v2/#).
+Al momento, l&#39;unico modo per sbloccare il tuo account è contattare il [supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it#).
