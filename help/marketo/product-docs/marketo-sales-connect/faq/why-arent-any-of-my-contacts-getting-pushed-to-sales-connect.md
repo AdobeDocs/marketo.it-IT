@@ -11,11 +11,11 @@ product_v2:
 feature_v2:
   - id: ab9cc269-26ac-5c58-b645-e0736aefe9f3
     internal-label: Marketo Sales Connect
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '91'
+source-wordcount: '88'
 ht-degree: 12%
 ---
 # Perché nessuno dei miei contatti viene inviato a [!DNL Sales Connect]? {#why-arent-any-of-my-contacts-getting-pushed-to-sales-connect}
 
-Se non è stato eseguito il push di alcun contatto, è possibile che la connessione [!DNL Salesforce] non sia valida. Vai alle [[!DNL Salesforce] impostazioni](https://toutapp.com/login) e disconnettiti, quindi riconnettiti. Concedi circa 20 minuti per il ripristino completo. Se il valore è ancora zero, [invia un caso](https://nation.marketo.com/t5/Support/ct-p/Support#) al supporto tecnico.
+Se non è stato eseguito il push di alcun contatto, è possibile che la connessione [!DNL Salesforce] non sia valida. Vai alle [[!DNL Salesforce] impostazioni](https://toutapp.com/login) e disconnettiti, quindi riconnettiti. Concedi circa 20 minuti per il ripristino completo. Se il valore è ancora zero, [invia un caso](https://experienceleague.adobe.com/support/v2/?lang=it#) al supporto tecnico.

@@ -12,10 +12,10 @@ feature_v2:
     internal-label: Integrations
   - id: ab9cc269-26ac-5c58-b645-e0736aefe9f3
     internal-label: Marketo Sales Connect
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '254'
-ht-degree: 6%
+source-wordcount: '251'
+ht-degree: 3%
 ---
 # Gestire il tuo profilo {#manage-your-profile}
 
@@ -35,7 +35,7 @@ Qui puoi aggiornare il tuo nome e/o la tua password.
 
 >[!NOTE]
 >
->Il tuo indirizzo e-mail è impostato per essere visualizzato solo. Se è necessario modificare anche questa impostazione, contatta il [supporto Marketo](https://nation.marketo.com/t5/support/ct-p/Support).
+>Il tuo indirizzo e-mail è impostato per essere visualizzato solo. Se è necessario modificare anche questa impostazione, contatta il [supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it).
 
 È inoltre possibile modificare la password in questa sezione. I passaggi sono descritti in questo documento.
 

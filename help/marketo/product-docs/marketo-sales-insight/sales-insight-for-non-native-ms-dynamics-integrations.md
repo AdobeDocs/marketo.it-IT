@@ -20,10 +20,10 @@ subfeature_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '1533'
-ht-degree: 2%
+source-wordcount: '1527'
+ht-degree: 1%
 ---
 # [!DNL Sales Insight] per le integrazioni di [!DNL Dynamics] MS non native {#sales-insight-for-non-native-ms-dynamics-integrations}
 
@@ -31,7 +31,7 @@ Se l&#39;account Adobe Marketo Engage è connesso a MS [!DNL Dynamics] tramite u
 
 >[!PREREQUISITES]
 >
->* La funzione &quot;MSI non nativo&quot; è stata abilitata per l’istanza Marketo prima di avviare la configurazione di MSI. Se non lo è e hai già acquistato la funzionalità, contatta il [supporto Marketo](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}. Se non hai ancora acquistato questa funzione, contatta il team dell’account di Adobe (il tuo Account Manager).
+>* La funzione &quot;MSI non nativo&quot; è stata abilitata per l’istanza Marketo prima di avviare la configurazione di MSI. Se non lo è e hai già acquistato la funzionalità, contatta il [supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it){target="_blank"}. Se non hai ancora acquistato questa funzione, contatta il team dell’account di Adobe (il tuo Account Manager).
 >* Scarica [pacchetto MSI per sincronizzazione personalizzata](https://mktg-cdn.marketo.com/community/MarketoSalesInsight_NonNative.zip){target="_blank"}.
 >* Una sottoscrizione a MS Dynamics con installazione MSI (al momento sono supportati solo [Dynamics Online](/help/marketo/product-docs/marketo-sales-insight/msi-for-microsoft-dynamics/installing/install-and-configure-marketo-sales-insight-in-microsoft-dynamics-online.md){target="_blank"}).
 >* Configurazione dell&#39;API REST di Marketo [completata](https://experienceleague.adobe.com/it/docs/marketo-developer/marketo/rest/rest-api){target="_blank"}. Le API CRUD esposte costituiranno la base per l’esecuzione della sincronizzazione non nativa.
@@ -274,6 +274,6 @@ Se l&#39;account Adobe Marketo Engage è connesso a MS [!DNL Dynamics] tramite u
 
    >[!NOTE]
    >
-   >Per i tipi di oggetto Lead/Contatti e Account: Marketo supporta l’utilizzo di campi personalizzati come campi ID esterni quando si utilizzano Marketo Sales Insights. Se hai bisogno di assistenza per questa personalizzazione, contatta il [Supporto Marketo](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+   >Per i tipi di oggetto Lead/Contatti e Account: Marketo supporta l’utilizzo di campi personalizzati come campi ID esterni quando si utilizzano Marketo Sales Insights. Se hai bisogno di assistenza per questa personalizzazione, contatta il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it){target="_blank"}.
 
    L&#39;utilizzo corretto dei campi esterni è fondamentale per una sincronizzazione non nativa riuscita. Se non riesci a visualizzare i dati in alcune visualizzazioni, è probabile che un determinato campo non sia stato sincronizzato correttamente. Ad esempio, se le attività e i momenti interessanti di un lead non vengono visualizzati quando si cerca nel widget MSI sotto il suo account, è probabile che l’azienda del lead o l’account non sia stato sincronizzato correttamente. L&#39;esecuzione di una richiesta GET per questo lead durante la specifica dei campi esterni consente di verificare se il lead è stato sincronizzato correttamente. Inoltre, l’e-mail per il venditore esterno in Marketo deve corrispondere a quella per tale utente in MS Dynamics. Se le e-mail non corrispondono, i dati potrebbero non essere visualizzati nella scheda Marketo in MS Dynamics.

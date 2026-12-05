@@ -10,11 +10,11 @@ product_v2:
 feature_v2:
   - id: 412786a7-b8da-5b9d-8c3f-2539a3faad9f
     internal-label: Sales Insight Actions
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '92'
+source-wordcount: '89'
 ht-degree: 13%
 ---
 # Perché nessuno dei miei contatti viene inviato a [!DNL Sales Insight Actions]? {#why-arent-any-of-my-contacts-getting-pushed-to-sales-insight-actions}
 
-Se non è stato eseguito il push di alcun contatto, è possibile che la connessione [!DNL Salesforce] non sia valida. Vai alle [[!DNL Salesforce] impostazioni](https://toutapp.com/login) e disconnettiti, quindi riconnettiti. Concedi circa 20 minuti per il ripristino completo. Se il valore è uguale a zero, [inviare un caso](https://nation.marketo.com/t5/Support/ct-p/Support#) al supporto tecnico Marketo.
+Se non è stato eseguito il push di alcun contatto, è possibile che la connessione [!DNL Salesforce] non sia valida. Vai alle [[!DNL Salesforce] impostazioni](https://toutapp.com/login) e disconnettiti, quindi riconnettiti. Concedi circa 20 minuti per il ripristino completo. Se il valore è uguale a zero, [inviare un caso](https://experienceleague.adobe.com/support/v2/?lang=it#) al supporto tecnico Marketo.

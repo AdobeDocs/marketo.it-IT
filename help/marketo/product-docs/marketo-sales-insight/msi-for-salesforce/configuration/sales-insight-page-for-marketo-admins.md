@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '376'
-ht-degree: 3%
+source-wordcount: '373'
+ht-degree: 2%
 ---
 # [!DNL Sales Insight] pagina per amministratori di Marketo {#sales-insight-page-for-marketo-admins}
 
@@ -58,11 +58,11 @@ Per impostazione predefinita, [!DNL Marketo Sales Insight] utilizza il campo Pun
 
    ![](assets/five.png)
 
-1. Selezionare il campo da utilizzare per le stelle.
+1. Select il campo da utilizzare per le stelle.
 
    ![](assets/six.png)
 
-1. Selezionare il campo da utilizzare per le fiamme.
+1. Select il campo da utilizzare per le fiamme.
 
    ![](assets/seven.png)
 
@@ -101,7 +101,7 @@ Se abilitata, gli utenti MSI possono visualizzare il proprio feed lead in un fee
 
 **Scadenza token:**
 
-La scadenza del token è controllata in Feature Manager. Per attivarlo o disattivarlo, contattare il [supporto Marketo](https://nation.marketo.com/t5/support/ct-p/Support). Se abilitati, tutti i token Marketo scadono entro 10 minuti. Se disabilitati, i token Marketo non scadranno.
+La scadenza del token è controllata in Feature Manager. Per attivarlo o disattivarlo, contattare il [supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it). Se abilitati, tutti i token Marketo scadono entro 10 minuti. Se disabilitati, i token Marketo non scadranno.
 
 I token generati prima dell’abilitazione della scadenza del token non avranno un tempo di scadenza per la convalida, pertanto non scadranno anche se la funzione è attualmente abilitata.
 

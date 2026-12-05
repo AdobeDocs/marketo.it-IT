@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '1769'
-ht-degree: 6%
+source-wordcount: '1766'
+ht-degree: 5%
 ---
 # Modelli e-mail {#email-templates}
 
@@ -44,7 +44,7 @@ Per un processo di progettazione accelerato e migliorato, puoi creare modelli e-
 
 >[!PREREQUISITES]
 >
->Per accedere al nuovo e-mail designer, la sottoscrizione a Marketo Engage deve essere migrata a [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/it/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Se il tuo abbonamento non è ancora stato migrato e desideri velocizzarne il processo, contatta il team di Adobe Account (il tuo account manager) o l’[assistenza Marketo](https://nation.marketo.com/t5/support/ct-p/Support).
+>Per accedere al nuovo e-mail designer, la sottoscrizione a Marketo Engage deve essere migrata a [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/it/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Se il tuo abbonamento non è ancora stato migrato e desideri velocizzarne il processo, contatta il team di Adobe Account (il tuo account manager) o l’[assistenza Marketo](https://experienceleague.adobe.com/support/v2/?lang=it).
 
 >[!NOTE]
 >
@@ -130,7 +130,7 @@ Scegli uno dei modelli predefiniti per iniziare subito a progettare modelli e-ma
 
 1. La scheda Modelli di esempio è aperta per impostazione predefinita.
 
-1. Seleziona il modello da utilizzare.
+1. Select il modello da utilizzare.
 
    ![](assets/sample-templates-1.png)
 
@@ -160,7 +160,7 @@ Scegli uno dei modelli predefiniti per iniziare subito a progettare modelli e-ma
 
    >[!TIP]
    >
-   >Selezionare il componente colonna n:n per definire il numero di colonne desiderato (tra tre e 10). Puoi anche definire la larghezza di ciascuna colonna spostando le frecce sotto di essa.
+   >Select il componente colonna n:n per definire il numero di colonne desiderato (tra tre e 10). Puoi anche definire la larghezza di ciascuna colonna spostando le frecce sotto di essa.
 
    ![](assets/add-structure-and-content-1.png)
 
@@ -192,7 +192,7 @@ Aggiungi le immagini archiviate nella sezione [Immagini e file](/help/marketo/pr
 
    >[!NOTE]
    >
-   >Per sostituire un&#39;immagine esistente, selezionala, quindi fai clic su **Seleziona una risorsa** nella scheda Impostazioni a destra.
+   >Per sostituire un&#39;immagine esistente, selezionala, quindi fai clic su **Select an asset** nella scheda Impostazioni a destra.
 
 ### Livelli, impostazioni e stili {#layers-settings-styles}
 
@@ -202,7 +202,7 @@ Apri la struttura di navigazione per accedere a strutture specifiche e alle rela
 
 L’esempio seguente illustra i passaggi per regolare la spaziatura e l’allineamento verticale all’interno di un componente struttura composto da colonne.
 
-1. Selezionare la colonna nel componente struttura direttamente nell&#39;area di lavoro o utilizzando la _struttura di spostamento_ visualizzata a sinistra.
+1. Select la colonna nel componente struttura direttamente nell&#39;area di lavoro o utilizzando la _struttura di navigazione_ visualizzata a sinistra.
 
 1. Dalla barra degli strumenti della colonna, fare clic sullo strumento _[!UICONTROL Select a column]_&#x200B;e scegliere quello che si desidera modificare.
 
@@ -219,7 +219,7 @@ L’esempio seguente illustra i passaggi per regolare la spaziatura e l’alline
    * Per **[!UICONTROL Alignment]**, seleziona l&#39;icona _Top_, _Middle_ o _Bottom_.
    * Per **[!UICONTROL Padding]**, definire la spaziatura per tutti i lati.
 
-     Selezionare **[!UICONTROL Different padding for each side]** se si desidera regolare la spaziatura. Fai clic sull&#39;icona _Blocca_ per interrompere la sincronizzazione.
+     Select **[!UICONTROL Different padding for each side]** se si desidera modificare la spaziatura. Fai clic sull&#39;icona _Blocca_ per interrompere la sincronizzazione.
 
    * Espandere la sezione **[!UICONTROL Advanced]** per definire gli stili in linea per la colonna.
 
@@ -233,7 +233,7 @@ L’esempio seguente illustra i passaggi per regolare la spaziatura e l’alline
 
 I token funzionano nel nuovo editor nello stesso modo in cui funzionano nel vecchio, ma l’icona ha un aspetto diverso. L’esempio seguente illustra l’aggiunta di un token di nome con testo di fallback.
 
-1. Seleziona il componente testo. Posiziona il cursore nel punto in cui desideri visualizzare il token e fai clic sull&#39;icona **Aggiungi personalizzazione**.
+1. Select il componente testo. Posiziona il cursore nel punto in cui desideri visualizzare il token e fai clic sull&#39;icona **Aggiungi personalizzazione**.
 
    ![](assets/personalize-content-1.png)
 
@@ -299,7 +299,7 @@ Sfrutta le opzioni di convalida di visualizzazione e contenuto disponibili nell�
 
   * Fai clic sull’icona della visualizzazione live (occhio) per l’anteprima del contenuto tra i dispositivi.
 
-  * Seleziona uno dei dispositivi predefiniti o immetti dimensioni personalizzate per visualizzare in anteprima il contenuto.
+  * Select uno dei dispositivi predefiniti o immetti dimensioni personalizzate per visualizzare in anteprima il contenuto.
 
 ### Altre opzioni {#more-options}
 
@@ -307,7 +307,7 @@ Dalle opzioni **Altro** nell&#39;editor dei contenuti, puoi eseguire le azioni s
 
 ![](assets/more-options-1.png)
 
-* **Reimposta modello**: selezionare questa opzione per cancellare l&#39;area di lavoro di progettazione e-mail visiva in un&#39;area di lavoro vuota e riavviare la creazione del contenuto.
+* **Ripristina modello**: esegui il Select per cancellare l&#39;area di lavoro di progettazione e-mail visiva in un&#39;area di lavoro vuota e riavviare la creazione del contenuto.
 
 * **Modifica la progettazione**: torna alla pagina _Progetta modello_. Da qui puoi intraprendere qualsiasi azione come descritto nella sezione [Progettare il modello](#design-your-template).
 

@@ -1,5 +1,5 @@
 ---
-description: Scopri l’interfaccia Adobe Experience Cloud e la shell unificata che fornisce Marketo Engage in una singola istanza. Utilizzalo per accedere, passare da un prodotto all’altro di Adobe e accedere all’Aiuto e alle notifiche.
+description: Scopri l’interfaccia di Adobe Experience Cloud e la shell unificata che fornisce Marketo Engage in una singola istanza. Utilizzalo per accedere, passare da un prodotto all’altro di Adobe e accedere all’Aiuto e alle notifiche.
 title: Panoramica sull’interfaccia di Adobe Experience Cloud
 exl-id: 7aaf6926-c921-4182-a8ef-d594643a5c1c
 feature: Integrations
@@ -17,13 +17,11 @@ feature_v2:
 subfeature_v2:
   - id: d1956f52-ecfd-4e01-8941-47af238acb0d
     internal-label: Help center
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 312
-ht-degree: 55%
-
+source-wordcount: '309'
+ht-degree: 53%
 ---
-
 # Panoramica sull’interfaccia di Adobe Experience Cloud {#adobe-experience-cloud-interface-overview}
 
 L&#39;interfaccia Adobe Experience Cloud consente di allineare il look and feel della shell delle applicazioni e dei servizi Adobe Experience Cloud. Ma è qualcosa di più di un nuovo design. Si tratta di un’applicazione a pagina singola che offre l’esperienza utente in una singola istanza.
@@ -32,7 +30,7 @@ L&#39;interfaccia Adobe Experience Cloud consente di allineare il look and feel 
 
 Se non hai già effettuato l&#39;accesso a un prodotto Adobe Experience Cloud, accedi direttamente a [!DNL Marketo Engage] qui: [https://experience.adobe.com/marketo-engage](https://experience.adobe.com/marketo-engage).
 
-Se _sei_ già connesso a un prodotto Adobe Experience Cloud, fai clic sull&#39;icona del menu e seleziona **[!DNL Marketo Engage]**.
+Se _hai_ già effettuato l&#39;accesso a un prodotto Adobe Experience Cloud, fai clic sull&#39;icona del menu e seleziona **[!DNL Marketo Engage]**.
 
 ![](assets/unified-shell-overview-1.png)
 
@@ -72,7 +70,7 @@ Fai clic sull&#39;icona del tuo profilo per cambiare la lingua o altre preferenz
 
 **Impossibile accedere a [!DNL Marketo Engage] tramite l&#39;interfaccia Experience Cloud. Quale potrebbe essere il problema?**
 
-Se è possibile accedere a Adobe Experience Cloud, ma viene visualizzato l&#39;errore &quot;Impossibile caricare la pagina&quot;, il problema potrebbe essere sul lato [!DNL Marketo Engage]. Contatta il [supporto Marketo](https://nation.marketo.com/t5/support/ct-p/Support) per assistenza.
+Se è possibile accedere a Adobe Experience Cloud, ma viene visualizzato l&#39;errore &quot;Impossibile caricare la pagina&quot;, il problema potrebbe essere sul lato [!DNL Marketo Engage]. Contatta il [supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it) per assistenza.
 
 **Dove sono finiti Cronologia utenti, Ricerca globale, Notifiche Marketo e barra delle applicazioni?**
 

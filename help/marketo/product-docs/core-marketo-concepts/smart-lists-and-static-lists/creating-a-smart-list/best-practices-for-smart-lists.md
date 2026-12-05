@@ -25,10 +25,10 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '592'
-ht-degree: 2%
+source-wordcount: '589'
+ht-degree: 1%
 ---
 # Best practice per gli elenchi avanzati {#best-practices-for-smart-lists}
 
@@ -40,7 +40,7 @@ Per semplificarne l’utilizzo e ottimizzare le prestazioni, vengono fornite le 
 >
 >**Ogni utente di Marketo Engage è diverso.** Maggiore è la dimensione del database, maggiore sarà l&#39;elaborazione. Maggiore è il numero di attività memorizzate, maggiore sarà il tempo necessario per la ricerca.
 >
->In caso di rallentamento, provare i suggerimenti riportati di seguito. Se il problema persiste, contattare il [Supporto Marketo](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+>In caso di rallentamento, provare i suggerimenti riportati di seguito. Se il problema persiste, contattare il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it){target="_blank"}.
 
 1. **Cronologia limite -** I filtri cronologia (ovvero i filtri attività) sono tra le operazioni che richiedono più tempo e risorse. Se devi utilizzarli, prova a limitare l’intervallo di date al più breve possibile, in modo da ridurre il set di dati ricercabile. Inoltre, gli intervalli di date non sostituiscono i periodi di conservazione. Esempio: se l’attività su cui stai eseguendo la query ha un periodo di conservazione di 90 giorni e scegli &quot;ultimi 100 giorni&quot;, verranno restituiti solo i risultati degli ultimi 90 giorni. I periodi di conservazione delle attività [&#x200B; si trovano qui](https://nation.marketo.com/t5/knowledgebase/marketo-activities-data-retention-policy/ta-p/251480){target="_blank"}.
 1. **Limita elenchi smart nidificati -** Quando si crea un nuovo elenco smart, limitare la quantità di filtri &quot;Membro di elenco smart&quot; utilizzati. Questa operazione è denominata nidificazione di elenchi avanzati e ogni elenco avanzato a cui si fa riferimento aumenterà il tempo di elaborazione. Fare riferimento a elenchi statici o utilizzare [segmentazione](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/create-a-segmentation.md){target="_blank"}.

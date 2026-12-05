@@ -18,10 +18,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '621'
-ht-degree: 5%
+source-wordcount: '618'
+ht-degree: 4%
 ---
 # Aggiungere il single sign-on a un portale {#add-single-sign-on-to-a-portal}
 
@@ -73,15 +73,13 @@ SSO è disabilitato per impostazione predefinita. Per abilitare SAML e configura
 
 1. Nel Marketo personale, fare clic su **[!UICONTROL Admin]**.
 
-   ![](assets/add-single-sign-on-to-a-portal-1.png)
-
 1. Fai clic su **[!UICONTROL Single Sign-On]**.
 
    ![](assets/add-single-sign-on-to-a-portal-2.png)
 
    >[!NOTE]
    >
-   >Se non vedi **[!UICONTROL Single Sign-On]** in **[!UICONTROL Admin]**, contatta il [Supporto Marketo](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+   >Se non vedi **[!UICONTROL Single Sign-On]** in **[!UICONTROL Admin]**, contatta il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it){target="_blank"}.
 
 1. Nella sezione **[!UICONTROL SAML Settings]** fare clic su **[!UICONTROL Edit]**.
 
@@ -95,7 +93,7 @@ SSO è disabilitato per impostazione predefinita. Per abilitare SAML e configura
 
    ![](assets/add-single-sign-on-to-a-portal-5.png)
 
-1. Selezionare il file **[!UICONTROL Identity Provider Certificate]**.
+1. Select il file **[!UICONTROL Identity Provider Certificate]**.
 
    ![](assets/add-single-sign-on-to-a-portal-6.png)
 

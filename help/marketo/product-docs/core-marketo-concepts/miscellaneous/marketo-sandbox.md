@@ -21,13 +21,11 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 306
-ht-degree: 3%
-
+source-wordcount: '303'
+ht-degree: 1%
 ---
-
 # Sandbox Marketo {#marketo-sandbox}
 
 Una sandbox di Marketo Engage è un’ulteriore istanza utilizzata a scopo di test prima dell’implementazione nell’ambiente di produzione.
@@ -51,7 +49,7 @@ Non è possibile sincronizzare una sandbox di Marketo con il CRM regolare se è 
 
 ## Copia istanza {#instance-copy}
 
-Puoi inviare un caso di supporto richiedendo una copia dell’istanza una tantum per riempire la sandbox. La copia dell&#39;istanza non riporterà _tutto_. Contattare il [Supporto Marketo](https://nation.marketo.com/t5/support/ct-p/Support) per ulteriori dettagli.
+Puoi inviare un caso di supporto richiedendo una copia dell’istanza una tantum per riempire la sandbox. La copia dell&#39;istanza non riporterà _tutto_. Contattare il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it) per ulteriori dettagli.
 
 >[!NOTE]
 >

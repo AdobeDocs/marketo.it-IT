@@ -10,10 +10,10 @@ product_v2:
 feature_v2:
   - id: 412786a7-b8da-5b9d-8c3f-2539a3faad9f
     internal-label: Sales Insight Actions
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '112'
-ht-degree: 12%
+source-wordcount: '109'
+ht-degree: 6%
 ---
 # Verificare l’e-mail {#verify-your-email}
 
@@ -41,4 +41,4 @@ Se disponi di un’identità e-mail non verificata, segui i passaggi indicati di
 
 >[!NOTE]
 >
->Se non ricevi l’e-mail di verifica, controlla la cartella di posta indesiderata. In caso contrario, contattare il [Supporto Marketo](https://nation.marketo.com/t5/support/ct-p/Support).
+>Se non ricevi l’e-mail di verifica, controlla la cartella di posta indesiderata. In caso contrario, contattare il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it).

@@ -33,10 +33,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1890727c45729d801a123686fc3ffc102b76048e
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '558'
-ht-degree: 4%
+source-wordcount: '555'
+ht-degree: 2%
 ---
 # Importare un programma {#import-a-program}
 
@@ -63,9 +63,9 @@ Un programma può essere importato da un abbonamento Marketo Engage a un altro. 
    >
    >* Importazione programmi è disponibile solo per gli utenti che dispongono di ruoli con l&#39;autorizzazione Importazione programmi abilitata. Ulteriori informazioni sulla gestione di [ruoli utente e autorizzazioni](/help/marketo/product-docs/administration/users-and-roles/managing-user-roles-and-permissions.md){target="_blank"}.
    >
-   >* Per collegare un account sandbox al tuo abbonamento live, contatta il [supporto Marketo](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+   >* Per collegare un account sandbox al tuo abbonamento live, contatta il [supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it){target="_blank"}.
 
-1. Selezionare un Marketo **[!UICONTROL Subscription]** e un programma da importare. Fai clic su **[!UICONTROL Next]**.
+1. Select a Marketo **[!UICONTROL Subscription]** e un programma da importare. Fai clic su **[!UICONTROL Next]**.
 
    ![](assets/import-a-program-3.png)
 

@@ -14,10 +14,10 @@ feature_v2:
 subfeature_v2:
   - id: d5c7388a-594e-4d15-9b39-98d6ce479e8b
     internal-label: Microsoft Dynamics
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '447'
-ht-degree: 2%
+source-wordcount: '444'
+ht-degree: 1%
 ---
 # Passaggio 3 di 3: connettere la soluzione Marketo con la connessione server-server {#step-3-of-3-connect-microsoft-dynamics-with-marketo-solution-s2s}
 
@@ -34,7 +34,7 @@ Passaggio finale della sincronizzazione.
 
 >[!IMPORTANT]
 >
->Se si esegue l&#39;aggiornamento da Autenticazione di base a [!DNL OAuth], è necessario contattare il [Supporto Marketo](https://nation.marketo.com/t5/support/ct-p/Support) per ricevere assistenza nell&#39;aggiornamento dei parametri aggiuntivi. Se si abilita questa funzionalità, la sincronizzazione verrà temporaneamente interrotta finché non verranno immesse nuove credenziali e la sincronizzazione non verrà riabilitata. Se desideri ripristinare la modalità di autenticazione precedente, la funzione può essere disabilitata (fino ad aprile 2022).
+>Se si esegue l&#39;aggiornamento da Autenticazione di base a [!DNL OAuth], è necessario contattare il [Supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it) per ricevere assistenza nell&#39;aggiornamento dei parametri aggiuntivi. Se si abilita questa funzionalità, la sincronizzazione verrà temporaneamente interrotta finché non verranno immesse nuove credenziali e la sincronizzazione non verrà riabilitata. Se desideri ripristinare la modalità di autenticazione precedente, la funzione può essere disabilitata (fino ad aprile 2022).
 
 >[!NOTE]
 >
@@ -70,19 +70,19 @@ Passaggio finale della sincronizzazione.
    >
    >Il nome utente in Marketo deve corrispondere all&#39;[indirizzo e-mail](https://docs.microsoft.com/en-us/power-platform/admin/manage-application-users#view-or-edit-the-details-of-an-application-user){target="_blank"} dell&#39;utente dell&#39;applicazione nel CRM. Il formato può essere `user@domain.com` o DOMINIO\utente.
 
-## Seleziona campi da sincronizzare {#select-fields-to-sync}
+## Campi Select da sincronizzare {#select-fields-to-sync}
 
 1. Fare clic su **[!UICONTROL Edit]** in **[!UICONTROL Step 2: Select Fields to Sync]**.
 
    ![](assets/image2015-3-16-9-3a51-3a28.png)
 
-1. Seleziona i campi da sincronizzare con Marketo in modo che siano preselezionati. Fai clic su **[!UICONTROL Save]**.
+1. Select i campi che desideri sincronizzare con Marketo, in modo che siano preselezionati. Fai clic su **[!UICONTROL Save]**.
 
    ![](assets/image2016-8-25-15-3a6-3a11.png)
 
 >[!NOTE]
 >
->Marketo memorizza un riferimento ai campi da sincronizzare. Se elimini un campo in [!DNL Dynamics], è consigliabile eliminare [sync disabilitato](/help/marketo/product-docs/crm-sync/salesforce-sync/enable-disable-the-salesforce-sync.md). Quindi aggiorna lo schema in Marketo modificando e salvando [Seleziona campi da sincronizzare](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/microsoft-dynamics-sync-details/microsoft-dynamics-sync-field-sync/editing-fields-to-sync-before-deleting-them-in-dynamics.md).
+>Marketo memorizza un riferimento ai campi da sincronizzare. Se elimini un campo in [!DNL Dynamics], è consigliabile eliminare [sync disabilitato](/help/marketo/product-docs/crm-sync/salesforce-sync/enable-disable-the-salesforce-sync.md). Quindi aggiorna lo schema in Marketo modificando e salvando [Campi Select in Sync](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/microsoft-dynamics-sync-details/microsoft-dynamics-sync-field-sync/editing-fields-to-sync-before-deleting-them-in-dynamics.md).
 
 ## Sincronizza campi per un filtro personalizzato {#sync-fields-for-a-custom-filter}
 

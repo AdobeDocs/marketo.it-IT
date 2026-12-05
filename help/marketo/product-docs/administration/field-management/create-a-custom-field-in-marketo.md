@@ -21,10 +21,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '192'
-ht-degree: 12%
+source-wordcount: '189'
+ht-degree: 8%
 ---
 # Creare un campo personalizzato in Marketo {#create-a-custom-field-in-marketo}
 
@@ -52,7 +52,7 @@ Scopri come creare un campo personalizzato in Marketo Engage per archiviare e ac
 
    >[!NOTE]
    >
-   >Anche se non sei in grado di selezionare l&#39;oggetto _Company_ da solo, puoi richiederlo contattando il [supporto Marketo](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+   >Anche se non sei in grado di selezionare l&#39;oggetto _Company_ da solo, puoi richiederlo contattando il [supporto Marketo](https://experienceleague.adobe.com/support/v2/?lang=it){target="_blank"}.
 
 1. Scegliere il campo _[!UICONTROL Type]_. Questo cambierà il modo in cui viene riprodotto negli elenchi avanzati e nei moduli in Marketo.
 
