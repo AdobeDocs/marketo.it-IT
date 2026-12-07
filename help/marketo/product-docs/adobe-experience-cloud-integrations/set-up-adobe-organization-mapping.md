@@ -19,11 +19,9 @@ topic_v2:
     internal-label: Security
 source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
 workflow-type: tm+mt
-source-wordcount: 239
+source-wordcount: '239'
 ht-degree: 5%
-
 ---
-
 # Configurare la mappatura dell’organizzazione Adobe {#set-up-adobe-organization-mapping}
 
 Per eseguire la sincronizzazione con le applicazioni Adobe, come Audience Manager, il connettore Marketo di CDP B2B, [!DNL Dynamic Chat] e così via, è necessario innanzitutto immettere le credenziali dell’organizzazione Adobe IMS in Marketo Engage.
@@ -49,7 +47,7 @@ Per eseguire la sincronizzazione con le applicazioni Adobe, come Audience Manage
 
    ![](assets/set-up-adobe-experience-cloud-audience-sharing-3.png)
 
-1. Immetti il [ID organizzazione Adobe IMS](https://experienceleague.adobe.com/docs/control-panel/using/faq.html?lang=it){target="_blank"}) e fai clic su **[!UICONTROL OK]**.
+1. Immetti il [ID organizzazione Adobe IMS](https://experienceleague.adobe.com/docs/control-panel/using/faq.html){target="_blank"}) e fai clic su **[!UICONTROL OK]**.
 
    ![](assets/set-up-adobe-experience-cloud-audience-sharing-4.png)
 
@@ -67,4 +65,4 @@ Per eseguire la sincronizzazione con le applicazioni Adobe, come Audience Manage
 
 1. Se _non_ hai già effettuato l&#39;accesso, verrà visualizzato un pop-up in una nuova scheda o finestra. Accedi all’organizzazione Adobe (questa azione convalida l’accesso all’organizzazione).
 
-È ora possibile [condividere i dati del pubblico](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/send-a-list-to-adobe-experience-cloud.md){target="_blank"} o [sincronizzare un pubblico](/help/marketo/product-docs/adobe-experience-cloud-integrations/sync-an-audience-from-adobe-experience-cloud.md){target="_blank"} da Adobe Experience Cloud.
+Ora puoi [condividere i dati sul pubblico](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/send-a-list-to-adobe-experience-cloud.md){target="_blank"} in o [sincronizzare un pubblico](/help/marketo/product-docs/adobe-experience-cloud-integrations/sync-an-audience-from-adobe-experience-cloud.md){target="_blank"} da Adobe Experience Cloud.
