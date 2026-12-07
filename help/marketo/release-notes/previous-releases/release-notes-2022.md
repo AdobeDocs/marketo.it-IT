@@ -255,7 +255,7 @@ Stiamo distribuendo la visualizzazione dei dettagli del modello di e-mail entro 
 * **Accesso API espanso per sottoscrizioni abilitate per CRM**: è in corso l&#39;espansione dell&#39;accesso API per sottoscrizioni per cui è abilitata la sincronizzazione CRM per consentire agli utenti di recuperare società, opportunità e venditori da Marketo Engage.
 * **Supporto per i tipi di dati &quot;nascosti&quot; in Forms**: consente di gestire i campi modulo nascosti tramite API.
 * **Supporto di più valori di confronto per isNot Form tramite regole**: consente di gestire la visibilità dei campi modulo in base al fatto che il valore di un altro campo non sia uno dei valori di un elenco specifico.
-* **Consenti l&#39;impostazione dei valori visualizzati e inviati in Seleziona elenchi separatamente**: imposta il valore visualizzato e il valore inviato in un campo separatamente. Ad esempio, mostra il nome di un hotel, ma invia un ID interno al backend.
+* **Consenti l&#39;impostazione di valori di visualizzazione e di valori inviati negli elenchi Select separatamente**: imposta il valore di visualizzazione e il valore inviato in un campo separatamente. Ad esempio, mostra il nome di un hotel, ma invia un ID interno al backend.
 * **Consenti impostazione di Disabilita tracciamento apertura durante la creazione o l&#39;aggiornamento dell&#39;e-mail**: crea un messaggio e-mail con tracciamento apertura disabilitato.
 
 ## Annunci

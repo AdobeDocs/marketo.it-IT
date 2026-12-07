@@ -11,11 +11,9 @@ topic_v2:
     internal-label: Privacy
 source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
 workflow-type: tm+mt
-source-wordcount: 371
+source-wordcount: '371'
 ht-degree: 20%
-
 ---
-
 # Richieste sulla privacy {#privacy-requests}
 
 Questo documento fornisce una panoramica sulla gestione delle singole richieste di privacy dei dati che puoi inviare a Marketo Engage tramite l’interfaccia utente di Privacy Service e l’API di Privacy Service.
@@ -44,7 +42,7 @@ Per richiedere l&#39;accesso e l&#39;eliminazione dei dati per Marketo Engage, �
 1. Identificare quanto segue:
 
    a. ID organizzazione IMS<br/>
-b. Indirizzo e-mail della persona su cui desideri agire
+   b. Indirizzo e-mail della persona su cui desideri agire
 
    Un ID organizzazione IMS è una stringa alfanumerica composta da 24 caratteri, con l&#39;aggiunta di @AdobeOrg. Se il team marketing o l&#39;amministratore di sistema interno di Adobe non conosce l&#39;ID organizzazione IMS dell&#39;organizzazione, contatta il supporto Adobe all&#39;indirizzo `gdprsupport@adobe.com`. Per inviare richieste all’API per la privacy è necessario l’ID organizzazione IMS.
 
@@ -61,9 +59,9 @@ b. Indirizzo e-mail della persona su cui desideri agire
 
 * &quot;action&quot;: **accesso** (access) o **eliminazione** (delete)
 * &quot;userIDs&quot;:
-   * &quot;namespace&quot;: **E-mail**
-   * &quot;type&quot;: **standard**
-   * &quot;value&quot;: `<Data Subject's Email Address>`
+  * &quot;namespace&quot;: **E-mail**
+  * &quot;type&quot;: **standard**
+  * &quot;value&quot;: `<Data Subject's Email Address>`
 
 &quot;include&quot;:
 
