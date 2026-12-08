@@ -32,7 +32,7 @@ Quando imposti i pattern di contenuto, il contenuto viene individuato automatica
 
    ![](assets/content-settings-create-patterns-hand.png)
 
-1. Aggiungi l’estensione URL del dominio in cui esiste la pagina web. Selezionare la categoria, ad esempio [!UICONTROL Blog], [!UICONTROL Article], [!UICONTROL Data Sheet], [!UICONTROL Press Release].
+1. Aggiungi l’estensione URL del dominio in cui esiste la pagina web. Select la categoria, ad esempio [!UICONTROL Blog], [!UICONTROL Article], [!UICONTROL Data Sheet], [!UICONTROL Press Release].
 
    ![](assets/content-settings-create-content-patterns-dm-hands.png)
 
