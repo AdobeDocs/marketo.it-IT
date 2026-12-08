@@ -1,5 +1,5 @@
 ---
-description: Migrazione AWS - Documentazione Marketo Engage - Documentazione del prodotto
+description: Scopri in che modo la migrazione di AWS influisce sull’abbonamento a Marketo Engage, compresi la pianificazione, l’impatto previsto sui servizi e i passaggi di preparazione consigliati.
 title: Migrazione AWS
 feature: Getting Started
 exl-id: a4bb6c23-ec63-43ec-9fbe-b1cb3928f233
@@ -9,10 +9,10 @@ product_v2:
 feature_v2:
   - id: 7bfc0dc0-0151-5cd6-9a7c-88bf3d0d493c
     internal-label: Getting Started
-source-git-commit: 91384ddefe8af5313a9959c8f660bc34d40bff63
+source-git-commit: 3d6924894c5de2b13e55051eb7cb8a7544304e8a
 workflow-type: tm+mt
-source-wordcount: '1284'
-ht-degree: 4%
+source-wordcount: '1459'
+ht-degree: 5%
 ---
 # Migrazione AWS {#aws-migration}
 
@@ -34,7 +34,7 @@ Durante la finestra di migrazione, tutti i servizi Marketo Engage non saranno di
 
 * **Rivedi e aggiorna i inserisce nell&#39;elenco Consentiti di accesso, accesso API, invio di e-mail, tracciamento web e integrazioni (come sincronizzazione CRM e webhook) per i IP di accesso**.
 
-* **Aggiungi nuovi indirizzi IP** e mantieni invariati gli IP correnti. Visualizza gli indirizzi IP da aggiungere tramite la [tabella seguente](#ip-addresses).
+* **Aggiungi nuovi indirizzi IP** e mantieni invariati gli IP correnti. Vedi la [tabella seguente](#ip-addresses) per gli indirizzi IP da aggiungere.
 
 ## Impatto previsto sui servizi {#impacts}
 
@@ -47,7 +47,7 @@ Gli impatti riportati di seguito non richiedono alcuna azione da parte tua.
 
 >[!IMPORTANT]
 >
->Se utilizzi [moduli esterni](/help/marketo/product-docs/demand-generation/forms/form-actions/embed-a-form-on-your-website.md){target="_blank"} e desideri evitare di perdere i dati di invio dei moduli raccolti mentre Marketo Engage non è disponibile durante la finestra di migrazione, contatta il [Supporto Adobe](https://experienceleague.adobe.com/it/support){target="_blank"} **almeno due giorni lavorativi** in anticipo e fornisci l&#39;ID modulo e l&#39;ID Munchkin dell&#39;abbonamento.
+>Se utilizzi [moduli esterni](/help/marketo/product-docs/demand-generation/forms/form-actions/embed-a-form-on-your-website.md){target="_blank"} e desideri evitare di perdere i dati di invio dei moduli raccolti mentre Marketo Engage non è disponibile durante la finestra di migrazione, contatta il [Supporto Adobe](https://experienceleague.adobe.com/en/support){target="_blank"} **almeno due giorni lavorativi** in anticipo e fornisci l&#39;ID modulo e l&#39;ID Munchkin dell&#39;abbonamento.
 
 ## Identificazione del centro dati/pod {#identify}
 
@@ -57,9 +57,11 @@ Prima di esaminare la pianificazione seguente, [scopri come identificare](/help/
 
 Le nuove date e le informazioni relative al centro dati/pod vengono aggiunte o modificate periodicamente, pertanto è necessario monitorare questa pianificazione per eventuali aggiornamenti. Non è possibile rinunciare o richiedere di spostare la migrazione a una data diversa.
 
-Se per qualche motivo una migrazione non ha esito positivo, riceverai una notifica e la pianificazione verrà riprogrammata.
+Se per qualche motivo una migrazione non ha esito positivo, riceverai una notifica e Adobe la ripianifica.
 
-+++Pianificazione di luglio
++++Pianificazione 2026
+
+### luglio 2026 {#july-26}
 
 <table>
  <tbody>
@@ -132,12 +134,10 @@ Se per qualche motivo una migrazione non ha esito positivo, riceverai una notifi
    <td>15:00 PDT</td>
    <td>Completato</td>
   </tr>
-  </body>
+  </tbody>
 </table>
 
-+++
-
-+++Pianificazione di agosto
+### Agosto 2026 {#aug-26}
 
 <table>
  <tbody>
@@ -186,12 +186,10 @@ Se per qualche motivo una migrazione non ha esito positivo, riceverai una notifi
    <td><i>Posticipato (data da definire)</i><br>
    Completato</td>
   </tr>
-  </body>
+  </tbody>
 </table>
 
-+++
-
-+++Pianificazione di settembre
+### Settembre 2026 {#sep-26}
 
 <table>
  <tbody>
@@ -249,12 +247,10 @@ Se per qualche motivo una migrazione non ha esito positivo, riceverai una notifi
    <td><i>18:00 PDT</i></td>
    <td><i>Posticipato (data da definire)</i></td>
   </tr>
-  </body>
+  </tbody>
 </table>
 
-+++
-
-+++ Pianificazione ottobre
+### Ottobre 2026 {#oct-26}
 
 <table>
  <tbody>
@@ -309,10 +305,10 @@ Se per qualche motivo una migrazione non ha esito positivo, riceverai una notifi
    <td>Completato<br>
    Completato</td>
   </tr>
-  </body>
+  </tbody>
 </table>
 
-+++
+### Novembre 2026 {#nov-26}
 
 <table>
  <tbody>
@@ -343,12 +339,70 @@ Se per qualche motivo una migrazione non ha esito positivo, riceverai una notifi
    <td>Completato<br>
    Completato</td>
   </tr>
-  </body>
+  </tbody>
+</table>
+
++++
+
+<table>
+ <tbody>
+  <tr>
+   <th style="width:25%">Data</th>
+   <th style="width:25%">Data center/pod</th>
+   <th style="width:25%">Ora</th>
+   <th style="width:25%">Stato</th>
+  </tr>
+  <tr>
+   <td>14 gennaio 2027</td>
+   <td>SJ01<br>
+   ABQ</td>
+   <td>16:00 PST<br>
+   17:00 PST</td>
+   <td>Secondo pianificazione<br>
+   Nei tempi previsti</td>
+  </tr>
+  <tr>
+   <td>20 gennaio 2027</td>
+   <td>AB04<br>
+   SJ19</td>
+   <td>16:00 PST<br>
+   17:00 PST</td>
+   <td>Secondo pianificazione<br>
+   Nei tempi previsti</td>
+  </tr>
+  <tr>
+   <td>22 gennaio 2027</td>
+   <td>SJ27<br>
+   AB21</td>
+   <td>16:00 PST<br>
+   17:00 PST</td>
+   <td>Secondo pianificazione<br>
+   Nei tempi previsti</td>
+  </tr>
+  <tr>
+   <td>27 gennaio 2027</td>
+   <td>SJ03<br>
+   AB12</td>
+   <td>16:00 PST<br>
+   17:00 PST</td>
+   <td>Secondo pianificazione<br>
+   Nei tempi previsti</td>
+  </tr>
+  <tr>
+   <td>29 gennaio 2027</td>
+   <td>SJ39<br>
+   SJ29</td>
+   <td>16:00 PST<br>
+   17:00 PST</td>
+   <td>Secondo pianificazione<br>
+   Nei tempi previsti</td>
+  </tr>
+  </tbody>
 </table>
 
 ## Indirizzi IP da aggiungere {#ip-addresses}
 
-Se l&#39;organizzazione utilizza un inserisco nell&#39;elenco Consentiti di IP, un firewall, un elenco di controllo di accesso, un gruppo di sicurezza o qualsiasi altro server o servizio di terze parti configurato per accettare connessioni da Marketo Engage, è possibile collaborare con il reparto IT per aggiungere gli indirizzi IP specifici del centro dati, elencati nella tabella seguente.
+Se l&#39;organizzazione utilizza un elenco Consentiti di IP, un firewall, un elenco di controllo di accesso, un gruppo di sicurezza o qualsiasi altro server o servizio di terze parti configurato per accettare connessioni da Marketo Engage, rivolgersi al reparto IT per aggiungere gli indirizzi IP elencati nella tabella seguente per il centro dati.
 
 <table>
 <tbody>
@@ -374,29 +428,33 @@ Se l&#39;organizzazione utilizza un inserisco nell&#39;elenco Consentiti di IP, 
 35.165.244.220<br>
 44.235.171.179</td>
 </tr>
-</body>
+</tbody>
 </table>
 
 ## Aggiornamenti e supporto {#support}
 
 Per informazioni aggiornate, aggiungi un segnalibro a questa pagina.
 
-Per gli aggiornamenti sullo stato, puoi [abbonarti per riceverli](https://experienceleague.adobe.com/it/docs/marketo/using/getting-started/things-to-know/system-status-notifications){target="_blank"} all&#39;inizio e al completamento della migrazione. Puoi anche visitare [status.adobe.com](https://status.adobe.com/it){target="_blank"} durante la finestra di migrazione.
+Per gli aggiornamenti sullo stato, puoi [abbonarti per riceverli](https://experienceleague.adobe.com/en/docs/marketo/using/getting-started/things-to-know/system-status-notifications){target="_blank"} all&#39;inizio e al completamento della migrazione. Puoi anche visitare [status.adobe.com](https://status.adobe.com/it){target="_blank"} durante la finestra di migrazione.
 
-In caso di domande, contatta il supporto Adobe tramite il portale di supporto in Admin Console o [Experience League](https://experienceleague.adobe.com/it/support){target="_blank"}.
+In caso di domande, contatta il supporto Adobe tramite il portale di supporto in Admin Console o [Experience League](https://experienceleague.adobe.com/en/support){target="_blank"}.
 
 ## Domande frequenti {#faq}
 
 **Dove sono memorizzati i dati?**
+
 Tutti i dati utente di Marketo vengono memorizzati su Amazon Web Services (AWS). Marketo ha trasferito la propria infrastruttura dai data center fisici di proprietà alla piattaforma cloud di livello enterprise di AWS.
 
 **Dove vengono memorizzati i dati personali in modo specifico?**
+
 I dati personali vengono memorizzati in Amazon Aurora, il servizio di database relazionale completamente gestito di AWS. Aurora replica i dati in sei modi in tre aree di disponibilità separate all&#39;interno dell&#39;area AWS per proteggere i dati personali da guasti hardware, deterioramento dello storage ed eventi dell&#39;infrastruttura localizzata.
 
-**A chi appartiene l&#39;ambiente di storage?**
+**A chi appartiene l&#39;ambiente di archiviazione?**
+
 L&#39;infrastruttura di storage è di proprietà e gestita da Amazon Web Services (AWS). Adobe (Marketo) opera come cliente di AWS secondo un modello di responsabilità condivisa: AWS è responsabile della sicurezza e della disponibilità dell’infrastruttura sottostante, mentre Adobe è responsabile della sicurezza dei dati e delle applicazioni in esecuzione al suo interno.
 
 **Quali sono i dettagli completi su produzione, percorsi di backup/ripristino di emergenza e tecnologia di storage?**
+
 Marketo utilizza Amazon Aurora, un motore di database relazionale nativo per il cloud completamente gestito da AWS, come tecnologia di database primaria. Aurora separa il calcolo e lo storage, replicando automaticamente i dati in sei modi in tre aree di disponibilità all&#39;interno dell&#39;area di produzione e richiedendo un quorum di quattro copie per confermare qualsiasi operazione di scrittura.
 
 Aurora esegue inoltre backup continui e automatici su Amazon S3 in tempo reale, consentendo il ripristino point-in-time (PITR) in qualsiasi secondo all&#39;interno della finestra di conservazione configurata.
@@ -404,11 +462,13 @@ Aurora esegue inoltre backup continui e automatici su Amazon S3 in tempo reale, 
 Al momento, l&#39;implementazione di Marketo per Aurora opera all&#39;interno di un&#39;unica area geografica AWS, senza replica tra aree geografiche diverse. I dati di produzione rimangono all&#39;interno dell&#39;infrastruttura regionale designata e il ripristino di emergenza viene fornito tramite la ridondanza dello storage AZ multiplo di Aurora e backup continui, anziché il failover geografico su un&#39;area secondaria. Questo aspetto può essere ulteriormente valutato con la maturazione dell’infrastruttura AWS di Marketo.
 
 **Come vengono gestiti gli annullamenti degli abbonamenti durante il periodo di inattività?**
+
 Gli abbonamenti standard e quelli annullati dagli elenchi (dai client e-mail) vengono ancora ricevuti e verranno elaborati poco dopo la migrazione.
 
 **Esistono alternative alla sospensione delle campagne?**
-Sì. Se desideri impedire alle persone di avanzare, ma non perdere i dati in arrivo, considera queste opzioni:
 
-* Aggiungi un passaggio di scelta: invece di disabilitare la campagna, lasciala attiva ma aggiungi un [passaggio del flusso di attesa](https://experienceleague.adobe.com/it/docs/marketo/using/product-docs/core-marketo-concepts/smart-campaigns/flow-actions/wait/wait-overview){target="_blank"} o un passaggio immediato &quot;Non eseguire nulla&quot; nella parte superiore del flusso. Imposta una [regola di scelta](https://experienceleague.adobe.com/it/docs/marketo/using/product-docs/core-marketo-concepts/smart-campaigns/flow-actions/use-add-choice-in-a-flow-step){target="_blank"} che indirizza le persone in questo stato di pausa, quindi aggiorna le regole di scelta quando sei pronto.
-* Rimuovi dal flusso: se alcune persone sono già entrate nella campagna ma è necessario arrestarne l&#39;avanzamento, utilizza l&#39;azione [Rimuovi dal flusso](https://experienceleague.adobe.com/it/docs/marketo/using/product-docs/core-marketo-concepts/smart-campaigns/flow-actions/remove-from-flow){target="_blank"} per estrarle senza disabilitare definitivamente il trigger della campagna.
+Sì. Se desideri impedire alle persone di avanzare ma non perdere i dati in arrivo, considera queste opzioni:
+
+* Aggiungi un passaggio di scelta: invece di disabilitare la campagna, lasciala attiva ma aggiungi un [passaggio del flusso di attesa](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/core-marketo-concepts/smart-campaigns/flow-actions/wait/wait-overview){target="_blank"} o un passaggio immediato &quot;Non eseguire nulla&quot; nella parte superiore del flusso. Imposta una [regola di scelta](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/core-marketo-concepts/smart-campaigns/flow-actions/use-add-choice-in-a-flow-step){target="_blank"} che indirizza le persone in questo stato di pausa, quindi aggiorna le regole di scelta quando sei pronto.
+* Rimuovi dal flusso: se alcune persone sono già entrate nella campagna ma è necessario arrestarne l&#39;avanzamento, utilizza l&#39;azione [Rimuovi dal flusso](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/core-marketo-concepts/smart-campaigns/flow-actions/remove-from-flow){target="_blank"} per estrarle senza disabilitare definitivamente il trigger della campagna.
 * Alternativa batch: se non hai bisogno di instradamenti o risposte istantanei e desideri semplicemente elaborare le persone durante la notte o a intervalli pianificati, puoi convertire le campagne trigger in campagne batch.
