@@ -35,7 +35,7 @@ Un URL di Target si trova nella pagina Imposta campagna e definisce l’URL o gl
 
    ![](assets/create-new-web-campaign-hand.jpg)
 
-1. Aggiungi **[!UICONTROL Campaign Name]**. Seleziona **[!UICONTROL Target Segment]**. Aggiungi **[!UICONTROL Target URL]**.
+1. Aggiungi **[!UICONTROL Campaign Name]**. Select a **[!UICONTROL Target Segment]**. Aggiungi **[!UICONTROL Target URL]**.
 
    ![](assets/set-web-campaign-hands.jpg)
 
@@ -80,7 +80,7 @@ Facendo clic sull&#39;icona più (![—](assets/image2015-2-18-8-3a40-3a59.png))
 
    ![](assets/create-new-web-campaign-hand.jpg)
 
-1. Aggiungi **[!UICONTROL Campaign Name]**. Seleziona **[!UICONTROL Target Segment]**. Aggiungi **[!UICONTROL Target URL]**.
+1. Aggiungi **[!UICONTROL Campaign Name]**. Select a **[!UICONTROL Target Segment]**. Aggiungi **[!UICONTROL Target URL]**.
 
    >[!NOTE]
    >

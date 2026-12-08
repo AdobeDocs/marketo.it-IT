@@ -74,7 +74,7 @@ Utilizza la barra di ricerca per trovare un frammento in base al nome. Fai clic 
 
 Personalizza le colonne da visualizzare nella tabella facendo clic sull&#39;icona _Personalizza tabella_ ( ![Personalizza icona tabella](assets/icon-column-settings.svg) ) in alto a destra.
 
-Selezionare le colonne desiderate e fare clic su **[!UICONTROL Apply]**.
+Select le colonne desiderate e fare clic su **[!UICONTROL Apply]**.
 
 ![Personalizza tabella modale](assets/access-and-manage-fragments-3.png){width="400" zoomable="yes"}
 
@@ -301,9 +301,9 @@ Quando crei/modifichi un modello e-mail o e-mail nell’editor di contenuto visi
 
 1. Per salvare il contenuto come frammento, fare clic su **[!UICONTROL More]** e scegliere **[!UICONTROL Save as Fragment]**.
 
-1. Seleziona i diversi elementi da includere nel frammento.
+1. Select i diversi elementi da includere nel frammento.
 
-   Selezionare più strutture tenendo premuto il pulsante Maiusc o Ctrl.
+   Select più strutture tenendo premuto il pulsante Maiusc o Ctrl.
 
    È possibile selezionare solo strutture adiacenti.
 

@@ -33,7 +33,7 @@ La sintassi delle e-mail di Marketo funziona solo nei modelli e nelle singole e-
 
 >[!CAUTION]
 >
->I valori delle classi contenenti sintassi Marketo (ad esempio mktoModule, mktoContainer, mktoText) sono soggetti a distinzione tra maiuscole e minuscole. I nomi degli attributi personalizzati (ad esempio mktoimgwidth, mktoname) non lo sono.
+>I valori delle classi contenenti sintassi Marketo (ad esempio mktoModule, mktoContainer, mktoText) sono soggetti a distinzione maiuscole/minuscole. I nomi degli attributi personalizzati (ad esempio mktoimgwidth, mktoname) non lo sono.
 
 ## Elementi {#elements}
 
@@ -366,7 +366,7 @@ Attributi facoltativi
 
 >[!NOTE]
 >
->I valori delle classi contenenti sintassi Marketo (ad esempio mktoModule, mktoContainer, mktoText) sono soggetti a distinzione tra maiuscole e minuscole. I nomi degli attributi personalizzati (ad esempio mktoimgwidth, mktoname) non lo sono.
+>I valori delle classi contenenti sintassi Marketo (ad esempio mktoModule, mktoContainer, mktoText) sono soggetti a distinzione maiuscole/minuscole. I nomi degli attributi personalizzati (ad esempio mktoimgwidth, mktoname) non lo sono.
 
 ## Contenitori {#containers}
 
