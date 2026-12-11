@@ -18,11 +18,9 @@ topic_v2:
     internal-label: Insights
 source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
 workflow-type: tm+mt
-source-wordcount: 220
+source-wordcount: '220'
 ht-degree: 3%
-
 ---
-
 # Panoramica approfondimenti e-mail {#email-insights-overview}
 
 **[!UICONTROL Email Insights]** fornisce informazioni approfondite dai dati storici per gli esperti di e-mail marketing. È costituito da due sezioni separate ma associate: [!UICONTROL Analytics] e [!UICONTROL Sends].
